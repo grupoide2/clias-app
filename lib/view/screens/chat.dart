@@ -4,6 +4,7 @@ import 'package:chatbot/model/requests/message_request.dart';
 import 'package:chatbot/service/connectivity_service.dart';
 import 'package:chatbot/service/sesion_chat_service.dart';
 import 'package:chatbot/service/chat_service.dart';
+import 'package:chatbot/view/screens/offline_chat.dart';
 import 'package:chatbot/view/widgets/pdf_viewer.dart';
 import 'package:chatbot/view/widgets/utils.dart';
 import 'package:flutter/material.dart';
@@ -18,6 +19,8 @@ class Chat extends StatefulWidget {
 }
 
 class _ChatbotPageState extends State<Chat> {
+  static const String _verSinConexion = "Ver respuestas sin conexión";
+
   bool isChecking = true;
   bool isOnline = false;
   final focusNode = FocusNode();
@@ -93,7 +96,8 @@ class _ChatbotPageState extends State<Chat> {
     try {
       final sessionId = await _obtenerSessionId();
       if (sessionId == null) {
-        throw const ChatbotException(ChatService.mensajeNoDisponible);
+        throw const ChatbotException(ChatService.mensajeNoDisponible,
+            servicioCaido: true);
       }
       final respuesta = await chatService.enviarMensaje(
         sessionId: sessionId,
@@ -103,6 +107,12 @@ class _ChatbotPageState extends State<Chat> {
       botones = respuesta.quickReplies();
     } on ChatbotException catch (e) {
       respuestaBot = {"text": e.mensaje, "isBot": true};
+      // Si el asistente no responde, se ofrecen las respuestas sin conexión (offline_messages.json).
+      if (e.servicioCaido) {
+        botones = [
+          {"title": _verSinConexion, "payload": ""}
+        ];
+      }
     }
 
     if (!mounted) return;
@@ -301,6 +311,10 @@ class _ChatbotPageState extends State<Chat> {
                     _mostrarDialogo(context, answer["payload"]);
                   } else if (answer["title"] == "Ver imagen") {
                     showPdfDialog(context, answer["payload"]);
+                  } else if (answer["title"] == _verSinConexion) {
+                    Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => const OfflineChat(sinInternet: false),
+                    ));
                   }
                 },
               ))

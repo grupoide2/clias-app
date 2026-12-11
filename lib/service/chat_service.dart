@@ -12,7 +12,12 @@ final _log = Logger('ChatService');
 class ChatbotException implements Exception {
   final String mensaje;
 
-  const ChatbotException(this.mensaje);
+  /// true si el asistente no respondió (sin red, timeout, 5xx o respuesta inválida):
+  /// la pantalla ofrece entonces las respuestas sin conexión. false para errores de la
+  /// petición (sesión expirada, mensaje inválido), que no se arreglan yendo al modo offline.
+  final bool servicioCaido;
+
+  const ChatbotException(this.mensaje, {this.servicioCaido = false});
 
   @override
   String toString() => mensaje;
@@ -61,13 +66,13 @@ class ChatService {
           .timeout(limite ?? tiempoMaximo);
     } on TimeoutException {
       _log.warning('Chatbot: tiempo de espera agotado');
-      throw const ChatbotException(mensajeNoDisponible);
+      throw const ChatbotException(mensajeNoDisponible, servicioCaido: true);
     } on http.ClientException catch (e) {
       _log.warning('Chatbot: sin conexión con el servidor: $e');
-      throw const ChatbotException(mensajeSinConexion);
+      throw const ChatbotException(mensajeSinConexion, servicioCaido: true);
     } catch (e) {
       _log.severe('Chatbot: error inesperado al enviar: $e');
-      throw const ChatbotException(mensajeNoDisponible);
+      throw const ChatbotException(mensajeNoDisponible, servicioCaido: true);
     }
 
     // El backend responde JSON en UTF-8; se decodifica explícitamente para no romper las tildes.
@@ -80,7 +85,7 @@ class ChatService {
         return respuesta;
       } catch (e) {
         _log.severe('Chatbot: respuesta inválida: $e');
-        throw const ChatbotException(mensajeNoDisponible);
+        throw const ChatbotException(mensajeNoDisponible, servicioCaido: true);
       }
     }
 
@@ -88,7 +93,10 @@ class ChatService {
     if (response.statusCode == 401 || response.statusCode == 403) {
       throw const ChatbotException(mensajeSesionExpirada);
     }
-    throw ChatbotException(ApiClient.errorMessage(cuerpo) ?? mensajeNoDisponible);
+    throw ChatbotException(
+      ApiClient.errorMessage(cuerpo) ?? mensajeNoDisponible,
+      servicioCaido: response.statusCode >= 500,
+    );
   }
 
   void cerrar() => _client.close();

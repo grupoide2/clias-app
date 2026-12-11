@@ -8,7 +8,10 @@ import 'package:flutter/services.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 
 class OfflineChat extends StatefulWidget {
-  const OfflineChat({super.key});
+  /// true: la usuaria no tiene internet. false: hay internet, pero el asistente no responde.
+  final bool sinInternet;
+
+  const OfflineChat({super.key, this.sinInternet = true});
 
   @override
   State<OfflineChat> createState() => _ChatbotPageState();
@@ -33,11 +36,14 @@ class _ChatbotPageState extends State<OfflineChat> {
   void initState() {
     super.initState();
     loadChatRules();
-    _messages.add({
-      "response":
-          '👋 ¡Hola! Soy tu asistente virtual de salud.\nEn este momento **no tienes conexión a internet**. Sin embargo, puedo responderte las preguntas que están a continuación.\nPor favor, **presiona el botón con la pregunta que quieras conocer!**',
-      "isBot": true
-    });
+    _messages.add({"response": _bienvenida, "isBot": true});
+  }
+
+  String get _bienvenida {
+    final motivo = widget.sinInternet
+        ? 'En este momento **no tienes conexión a internet**.'
+        : 'En este momento **el asistente no está disponible**.';
+    return '👋 ¡Hola! Soy tu asistente virtual de salud.\n$motivo Sin embargo, puedo responderte las preguntas que están a continuación.\nPor favor, **presiona el botón con la pregunta que quieras conocer!**';
   }
 
   void loadChatRules() async {
@@ -61,11 +67,7 @@ class _ChatbotPageState extends State<OfflineChat> {
       dataPayload = offlineMessages[message];
     } else if (message == "Regresar") {
       _messages.clear();
-      _messages.add({
-        "response":
-            '👋 ¡Hola! Soy tu asistente virtual de salud.\nEn este momento **no tienes conexión a internet**. Sin embargo, puedo responderte las preguntas que están a continuación.\nPor favor, **presiona el botón con la pregunta que quieras conocer!**',
-        "isBot": true
-      });
+      _messages.add({"response": _bienvenida, "isBot": true});
       _quickReplies = [
         {"title": "¿Qué es el VPH?", "payload": ""},
         {"title": "¿Qué es el Cáncer de Cuello Uterino?", "payload": ""},

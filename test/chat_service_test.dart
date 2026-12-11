@@ -115,5 +115,41 @@ void main() {
             .having((e) => e.mensaje, 'mensaje', ChatService.mensajeNoDisponible)),
       );
     });
+
+    group('servicioCaido (ofrecer respuestas sin conexión)', () {
+      Future<ChatbotException> error(MockClient client, {Duration? limite}) async {
+        try {
+          await ChatService(headers: _headers, client: client)
+              .enviarMensaje(sessionId: _sessionId, mensaje: 'hola', limite: limite);
+        } on ChatbotException catch (e) {
+          return e;
+        }
+        fail('se esperaba ChatbotException');
+      }
+
+      test('true si el asistente no responde: 5xx, sin red, timeout o respuesta inválida', () async {
+        expect((await error(MockClient((_) async => _json({'mensaje': 'caído'}, 503)))).servicioCaido, isTrue);
+        expect((await error(MockClient((_) async => _json({}, 500)))).servicioCaido, isTrue);
+        expect((await error(MockClient((_) async => throw http.ClientException('refused')))).servicioCaido,
+            isTrue);
+        expect((await error(MockClient((_) async => _json({'ruta': 'faq'}, 200)))).servicioCaido, isTrue);
+        final lento = MockClient((_) async {
+          await Future<void>.delayed(const Duration(milliseconds: 200));
+          return _json({'respuesta': 'tarde', 'ruta': 'faq'}, 200);
+        });
+        expect((await error(lento, limite: const Duration(milliseconds: 50))).servicioCaido, isTrue);
+      });
+
+      test('false en errores de la petición: sesión expirada o mensaje inválido', () async {
+        expect((await error(MockClient((_) async => http.Response('', 401)))).servicioCaido, isFalse);
+        expect((await error(MockClient((_) async => http.Response('', 403)))).servicioCaido, isFalse);
+        expect(
+            (await error(MockClient((_) async =>
+                    _json({'mensaje': 'El mensaje no puede superar 1000 caracteres'}, 400))))
+                .servicioCaido,
+            isFalse);
+        expect((await error(MockClient((_) async => _json({}, 404)))).servicioCaido, isFalse);
+      });
+    });
   });
 }
