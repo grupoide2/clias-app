@@ -45,9 +45,34 @@ void main() {
 
       expect(
         r.textoParaMostrar(),
-        'Las vacunas se conservan entre +2 °C y +8 °C [1].\n\n'
+        'Las vacunas se conservan entre +2 °C y +8 °C.\n\n'
         '_Fuentes: MSP Ecuador, 2026: Manual de Inmunizaciones, p. 58_',
       );
+    });
+
+    test('en respuestas generadas quita las marcas [n] sin dejar espacios sueltos', () {
+      final r = ChatbotRespuesta.fromJson({
+        'respuesta': 'Si estás en peligro, llama al 911 [1]. También hay apoyo [1][2] y '
+            'centros de atención [1, 2]: 07 284 2601 [3].\n\n_Aviso de respuesta generada._',
+        'ruta': 'rag',
+        'fuentes': [
+          {'tipo': 'faq_validada', 'etiqueta': 'Respuesta validada CLIAS'},
+        ],
+      });
+
+      expect(
+        r.textoParaMostrar(),
+        'Si estás en peligro, llama al 911. También hay apoyo y '
+        'centros de atención: 07 284 2601.\n\n_Aviso de respuesta generada._',
+      );
+    });
+
+    test('no toca los corchetes de las FAQ validadas ni de las respuestas fijas', () {
+      for (final ruta in ['faq', 'fijo']) {
+        final r = ChatbotRespuesta.fromJson(
+            {'respuesta': 'Texto validado [1].', 'ruta': ruta, 'fuentes': []});
+        expect(r.textoParaMostrar(), 'Texto validado [1].');
+      }
     });
   });
 }

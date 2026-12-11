@@ -51,15 +51,23 @@ class ChatbotRespuesta {
     return botones.isEmpty ? null : botones;
   }
 
+  /// Marcas de cita del LLM: [1], [1][2], [1, 2], con el espacio que las precede.
+  static final RegExp _citas = RegExp(r'\s*\[\d+(?:\s*[,;]\s*\d+)*\]');
+
   /// Texto de la burbuja: la respuesta y, si hubo guías oficiales, la lista de fuentes.
+  ///
+  /// En las respuestas generadas (ruta rag) se quitan las marcas [n]: el backend no envía a qué
+  /// número corresponde cada fuente y, cuando citan una FAQ validada, no hay nada que mostrar,
+  /// así que quedaban sueltas. Las guías oficiales siguen listadas al final.
   String textoParaMostrar() {
+    final texto = ruta == 'rag' ? respuesta.replaceAll(_citas, '') : respuesta;
     final documentos = fuentes
         .where((f) => f.tipo == 'documento' && f.etiqueta != null)
         .map((f) => f.etiqueta!)
         .toSet()
         .toList();
-    if (documentos.isEmpty) return respuesta;
-    return '$respuesta\n\n_Fuentes: ${documentos.join(' · ')}_';
+    if (documentos.isEmpty) return texto;
+    return '$texto\n\n_Fuentes: ${documentos.join(' · ')}_';
   }
 }
 
