@@ -1,0 +1,5278 @@
+[
+ {
+  "consulta": "buen día, ¿cómo estás?",
+  "fija": null,
+  "sugerencias": [
+   "utter_saludo",
+   "utter_despedida",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "hola, necesito información",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "buenas noches",
+  "fija": null,
+  "sugerencias": []
+ },
+ {
+  "consulta": "gracias por la información, hasta luego",
+  "fija": null,
+  "sugerencias": [
+   "utter_despedida",
+   "utter_automuestreo_concepto",
+   "utter_violencia_genero_confidencialidad"
+  ]
+ },
+ {
+  "consulta": "gracias por la ayuda",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_estilo_vida",
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "Ya no tengo dudas, gracias",
+  "fija": null,
+  "sugerencias": [
+   "utter_saludo"
+  ]
+ },
+ {
+  "consulta": "¿El VPH se transmite siempre que hay contacto sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_concepto",
+   "utter_vih_formas_transmision",
+   "utter_vph_asintomatico"
+  ]
+ },
+ {
+  "consulta": "¿El VPH se puede transmitir por contacto de piel con piel?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_formas_transmision",
+   "utter_vph_concepto",
+   "utter_vih_indetectable"
+  ]
+ },
+ {
+  "consulta": "¿Puedo tocar a mi pareja si tiene VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_vph_infidelidad_dudas",
+   "utter_vph_vida_sexual"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los principales tipos de virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_tipos",
+   "utter_vph_causas",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿Sabes cuáles son los tipos de vph que existen?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_vph_tipos",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos tipos de VPH existen?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_tipos",
+   "utter_its_concepto_tipos",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "¿El VPH es una infección que la mayoría de las personas tiene en algún momento?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_frecuencia",
+   "utter_vph_asintomatico",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Casi todos los adultos se contagian de VPH alguna vez?",
+  "fija": null,
+  "sugerencias": [
+   "utter_despedida",
+   "utter_vph_frecuencia",
+   "utter_its_herpes"
+  ]
+ },
+ {
+  "consulta": "¿el virus del papiloma humano es una enfermedad común?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_frecuencia",
+   "utter_vph_gravedad",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "¿El VPH es una ITS como la sífilis o la gonorrea?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_its_sifilis",
+   "utter_its_gonorrea"
+  ]
+ },
+ {
+  "consulta": "¿El virus del papiloma humano tiene relación con otras ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_vph_consecuencias",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿El VPH está relacionado con otras ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_relacion_cancer",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "qué otras enfermedades se relacionan con el virus del papiloma",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causa_otras_enfermedades",
+   "utter_vph_gravedad",
+   "utter_vph_vih_diferencias"
+  ]
+ },
+ {
+  "consulta": "el VPH puede generar problemas fuera del área genital",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causa_otras_enfermedades",
+   "utter_its_herpes",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "el VPH puede generar otras enfermedades",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causa_otras_enfermedades",
+   "utter_vph_gravedad",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets"
+  ]
+ },
+ {
+  "consulta": "El vph y el sida estan relacionados?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vih_diferencias",
+   "utter_vph_relacion_cancer",
+   "utter_vih_concepto"
+  ]
+ },
+ {
+  "consulta": "¿El virus del papiloma humano y el VIH son enfermedades relacionadas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_herpes_diferencias",
+   "utter_vph_vih_diferencias",
+   "utter_vph_gravedad"
+  ]
+ },
+ {
+  "consulta": "el vph y el sida son las mismas enfermedades?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vih_diferencias",
+   "utter_vph_herpes_diferencias",
+   "utter_vih_concepto"
+  ]
+ },
+ {
+  "consulta": "Qué los hace distintos: VPH y herpes",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_herpes_diferencias",
+   "utter_vph_tipos",
+   "utter_its_herpes"
+  ]
+ },
+ {
+  "consulta": "el vph es igual al herpes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_herpes_diferencias",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_vph_vih_diferencias"
+  ]
+ },
+ {
+  "consulta": "Quiero saber las diferencias entre el VPH y el herpes",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_herpes_diferencias",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_vph_vih_diferencias"
+  ]
+ },
+ {
+  "consulta": "¿Qué tan grave es el virus del papiloma?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_gravedad",
+   "utter_vph_frecuencia",
+   "utter_vph_riesgos_hombres"
+  ]
+ },
+ {
+  "consulta": "¿tener VPH es algo grave?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_gravedad",
+   "utter_vph_riesgos_hombres",
+   "utter_its_consecuencias"
+  ]
+ },
+ {
+  "consulta": "es peligroso tener virus del papiloma humano",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_tipos",
+   "utter_vph_gravedad",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "Si tengo verrugas en el pipi entonces tengo virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_vph_consecuencias",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿El VPH causa dolor o molestias?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_sintomas",
+   "utter_vph_causas",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "¿El VPH puede causar sangrado o cambios en la piel?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_sintomas",
+   "utter_vph_causa_otras_enfermedades",
+   "utter_parto_seguro_hemorragia"
+  ]
+ },
+ {
+  "consulta": "Cómo detecto el virus del papiloma humano",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_vph_consecuencias",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿El VPH se puede detectar con un análisis de sangre?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_pruebas_deteccion",
+   "utter_infertilidad_pruebas",
+   "utter_its_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se diagnostica el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sifilis",
+   "utter_infertilidad_pruebas",
+   "utter_vph_pruebas_deteccion"
+  ]
+ },
+ {
+  "consulta": "¿El cáncer es resultado de tener VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_vph_relacion_cancer"
+  ]
+ },
+ {
+  "consulta": "¿Cómo puede el VPH causar cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_vph_relacion_cancer",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "¿De qué manera el VPH influye en el cáncer de matriz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_relacion_cancer",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "El VPH puede afectar el pene?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_fertilidad",
+   "utter_vph_durante_embarazo",
+   "utter_embarazo_seguro_preeclampsia"
+  ]
+ },
+ {
+  "consulta": "Si soy hombre y tengo vph, es peligroso?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_riesgos_hombres",
+   "utter_vph_gravedad",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "qué problemas de salud causa el vph en los hombres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_infertilidad_masculina",
+   "utter_vph_riesgos_hombres"
+  ]
+ },
+ {
+  "consulta": "el virus del papiloma humano es muy riesgoso en las mujeres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_riesgos_mujeres",
+   "utter_vph_riesgos_hombres",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "Qué problemas puede provocar el VPH en las mujeres",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_riesgos_mujeres",
+   "utter_vph_causa_otras_enfermedades",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "Dime que riesgos tiene una mujer que tiene vph",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_riesgos_mujeres",
+   "utter_vph_riesgos_hombres",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "Puedo evitar el vph si me vacuno?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_seguridad",
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "La vacuna es una forma de prevención del vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_prevencion",
+   "utter_its_prevencion_metodos",
+   "utter_its_prevencion_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Qué hábitos me protegen del VPH específicamente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_recursos_legales",
+   "utter_infertilidad_estilo_vida",
+   "utter_infertilidad_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Qué opciones de tratamiento hay para el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_tratamiento",
+   "utter_vph_tratamiento",
+   "utter_infertilidad_alternativas"
+  ]
+ },
+ {
+  "consulta": "¿cuál es el tratamiento para el virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_tratamiento",
+   "utter_vph_causas",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿El sistema inmunológico puede eliminar el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_tratamiento",
+   "utter_vph_pruebas_deteccion",
+   "utter_vph_concepto"
+  ]
+ },
+ {
+  "consulta": "en qué afecta el vph en mi vida sexual",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vida_sexual",
+   "utter_vph_durante_embarazo",
+   "utter_salud_sexual_placer"
+  ]
+ },
+ {
+  "consulta": "si tengo vph ya no puedo tener relaciones sexuales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vida_sexual",
+   "utter_salud_sexual_primera_vez",
+   "utter_salud_sexual_practicas_seguras"
+  ]
+ },
+ {
+  "consulta": "¿puedo tener sexo si tengo virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_consecuencias",
+   "utter_vph_causas",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿Es necesario contarle a mi pareja si tengo el virus del papiloma?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_vph_causas",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿Es bueno hablar del VPH con una nueva pareja?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_its_pruebas_frecuencia",
+   "utter_salud_sexual_primera_vez"
+  ]
+ },
+ {
+  "consulta": "¿Tengo que ser honesta con mi pareja sobre mi diagnóstico de vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_cancer_cuello_uterino_apoyo_emocional",
+   "utter_vph_infidelidad_dudas"
+  ]
+ },
+ {
+  "consulta": "¿Debo sospechar de mi pareja si me diagnosticaron VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_its_tratamiento",
+   "utter_infertilidad_pareja"
+  ]
+ },
+ {
+  "consulta": "¿El virus del papiloma solo se contagia si hay infidelidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_infidelidad_dudas",
+   "utter_vph_concepto",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "¿Tener vph significa que mi pareja me fue infiel?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_infidelidad_dudas",
+   "utter_vph_vida_sexual",
+   "utter_automuestreo_interpretacion_resultados"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa con mi fertilidad si tengo VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_fertilidad",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Puedo quedar embarazada si tengo VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_infertilidad_alternativas",
+   "utter_embarazo_prev_metodos"
+  ]
+ },
+ {
+  "consulta": "¿El VPH afecta los espermatozoides?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_durante_embarazo",
+   "utter_vph_vida_sexual",
+   "utter_vph_riesgos_hombres"
+  ]
+ },
+ {
+  "consulta": "¿El vph en el embarazo implica complicaciones graves?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_durante_embarazo",
+   "utter_embarazo_seguro_control_prenatal",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "El virus del papiloma humano afecta el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_fertilidad",
+   "utter_vph_riesgos_hombres",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "¿El virus del papiloma puede causar complicaciones graves en el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_durante_embarazo",
+   "utter_vph_causa_otras_enfermedades",
+   "utter_vph_riesgos_mujeres"
+  ]
+ },
+ {
+  "consulta": "que vacunas hay para el virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "Vacunas para el virus del papiloma humano",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "virus del papiloma humano vacunas",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "La vacuna contra el virus del papiloma humano es confiable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Hay riesgo al aplicarme la vacuna contra el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_vacunas",
+   "utter_cancer_cuello_uterino_vacuna"
+  ]
+ },
+ {
+  "consulta": "Si me vacuno para el vph es seguro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_vida_sexual",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas inyecciones necesito para estar protegida?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_dosis_y_beneficios",
+   "utter_infertilidad_frecuencia",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Es necesario vacunarse más de una vez contra el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_edad",
+   "utter_cancer_cuello_uterino_vacuna"
+  ]
+ },
+ {
+  "consulta": "¿Vacunarse contra el VPH tiene beneficios?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_edad",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "¿La vacuna del VPH tiene sentido después de estar infectado?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_vph_vacunas_post_infeccion",
+   "utter_vph_asintomatico"
+  ]
+ },
+ {
+  "consulta": "¿La vacuna es útil si ya estuve infectado con VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_its_sintomas_generales",
+   "utter_vph_vacunas_seguridad"
+  ]
+ },
+ {
+  "consulta": "Es recomendable vacunarse si tengo VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_edad",
+   "utter_cancer_cuello_uterino_vacuna"
+  ]
+ },
+ {
+  "consulta": "¿La vacuna del VPH provoca fiebre?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_seguridad"
+  ]
+ },
+ {
+  "consulta": "Qué me puede pasar si me vacuno contra el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_cancer_cuello_uterino_vacuna"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los efectos secundarios de la vacuna contra el virus del papiloma humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_vph_vacunas_seguridad",
+   "utter_vph_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Hasta qué edad se puede vacunar contra el vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_edad",
+   "utter_vph_vacunas",
+   "utter_despedida"
+  ]
+ },
+ {
+  "consulta": "Dime la edad recomendable para las vacunas contra el vph",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_edad",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "mi hija tiene 15 años, puede vacunarse contra el vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_edad",
+   "utter_vph_vacunas",
+   "utter_cancer_cuello_uterino_vacuna"
+  ]
+ },
+ {
+  "consulta": "¿Qué cosas pueden causar el vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causa_otras_enfermedades",
+   "utter_vph_durante_embarazo",
+   "utter_automuestreo_errores_comunes"
+  ]
+ },
+ {
+  "consulta": "¿por qué surge el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_pruebas_deteccion",
+   "utter_vph_concepto",
+   "utter_vph_tratamiento"
+  ]
+ },
+ {
+  "consulta": "dime las causas del virus del papiloma humano",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_vph_sintomas",
+   "utter_vph_fertilidad"
+  ]
+ },
+ {
+  "consulta": "¿El VPH siempre tiene consecuencias graves?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_consecuencias",
+   "utter_vph_asintomatico",
+   "utter_its_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las consecuencias del vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_consecuencias",
+   "utter_its_consecuencias",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las consecuencias del vph para la salud?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_consecuencias",
+   "utter_its_consecuencias",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Es común que las personas con VPH no presenten síntomas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_gonorrea",
+   "utter_vph_asintomatico"
+  ]
+ },
+ {
+  "consulta": "el virus del papiloma humano puede ser asintomatico?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_vph_consecuencias",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿el vph puede ser asintomatico?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_asintomatico",
+   "utter_vih_sintomas",
+   "utter_vph_pruebas_deteccion"
+  ]
+ },
+ {
+  "consulta": "Quiero aprender sobre el VIH",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_importancia",
+   "utter_vih_concepto",
+   "utter_vih_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿Cómo funciona el VIH dentro del cuerpo humano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_autoconocimiento",
+   "utter_vih_sintomas",
+   "utter_vih_prevencion_pep"
+  ]
+ },
+ {
+  "consulta": "¿El uso de PrEP previene el VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prevencion_prep",
+   "utter_vih_prep_pep_diferencias",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "Dime la diferencia entre vih y sida",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_sida_diferencia",
+   "utter_vph_vih_diferencias",
+   "utter_automuestreo_vs_papanicolaou"
+  ]
+ },
+ {
+  "consulta": "¿Es posible vivir con VIH sin desarrollar SIDA?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_sida_diferencia",
+   "utter_vih_tratamiento",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿El SIDA es más grave que el VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_sida_diferencia",
+   "utter_vph_gravedad",
+   "utter_vih_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Solo las personas con muchas parejas pueden tener VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pareja",
+   "utter_vih_formas_transmision",
+   "utter_vih_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿Puedo contagiarme de VIH por besar a alguien?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_concepto",
+   "utter_vih_formas_transmision",
+   "utter_vih_sida_diferencia"
+  ]
+ },
+ {
+  "consulta": "¿Puedo contagiarme de VIH por compartir utensilios?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_formas_transmision",
+   "utter_vih_concepto",
+   "utter_vph_concepto"
+  ]
+ },
+ {
+  "consulta": "¿La PrEP permite tener sexo sin protección?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_practicas_seguras",
+   "utter_vph_vida_sexual",
+   "utter_salud_sexual_consentimiento"
+  ]
+ },
+ {
+  "consulta": "¿Tengo que usar condón si tomo PrEP?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prevencion_prep",
+   "utter_vih_prep_efectos_secundarios",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿La PrEP es igual de efectiva en todas las personas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prevencion_prep",
+   "utter_salud_sexual_derechos",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets"
+  ]
+ },
+ {
+  "consulta": "Podria tener complicaciones en mi salud si tomo la PrEP?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_efectos_secundarios",
+   "utter_vih_prevencion_prep",
+   "utter_salud_sexual_placer"
+  ]
+ },
+ {
+  "consulta": "Cuales son los efectos secuandarios de la prep?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_efectos_secundarios",
+   "utter_automuestreo_efectos_secundarios",
+   "utter_vih_prevencion_prep"
+  ]
+ },
+ {
+  "consulta": "Dime los efectos secundarios de la prep?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_efectos_secundarios",
+   "utter_automuestreo_efectos_secundarios",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "que diferencia hay entre prep y pep?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_pep_diferencias",
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_vih_sida_diferencia"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es la forma correcta de usar la PrEP y la PEP?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_pep_diferencias",
+   "utter_vih_prevencion_prep",
+   "utter_vih_prevencion_pep"
+  ]
+ },
+ {
+  "consulta": "prep y pep son lo mismo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_pep_diferencias",
+   "utter_vih_prevencion_pep",
+   "utter_vph_herpes_diferencias"
+  ]
+ },
+ {
+  "consulta": "la pep es buena para el vih",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prevencion_pep",
+   "utter_vih_prep_pep_diferencias",
+   "utter_postparto_seguro_lactancia"
+  ]
+ },
+ {
+  "consulta": "Es necesario tomar la PEP después de una posible exposición al VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prevencion_pep",
+   "utter_vih_prep_pep_diferencias",
+   "utter_vih_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Qué debo hacer si tuve una situación de riesgo y quiero tomar la PEP?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_prep_pep_diferencias",
+   "utter_vih_prevencion_pep",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es la prueba más confiable para detectar el VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas",
+   "utter_its_pruebas",
+   "utter_vph_pruebas_deteccion"
+  ]
+ },
+ {
+  "consulta": "¿La prueba de VIH es privada y confidencial?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_its_pruebas_donde",
+   "utter_vih_pruebas"
+  ]
+ },
+ {
+  "consulta": "dime que pruebas existen para el vih",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas",
+   "utter_vih_tratamiento",
+   "utter_vih_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Tengo que hacerme una prueba de vih despues de coger con mi pareja?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_its_pruebas_frecuencia",
+   "utter_vih_pareja"
+  ]
+ },
+ {
+  "consulta": "¿Debo hacerme una prueba de VIH cada vez que tengo sexo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_its_pruebas_frecuencia",
+   "utter_salud_sexual_primera_vez"
+  ]
+ },
+ {
+  "consulta": "¿Cada cuánto debo hacerme la prueba de VIH si tengo una vida sexual activa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_vih_pruebas_frecuencia",
+   "utter_salud_sexual_revisiones"
+  ]
+ },
+ {
+  "consulta": "¿El dolor de garganta es un síntoma del VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_sintomas",
+   "utter_parto_seguro_dolor",
+   "utter_cancer_cuello_uterino_sintomas_asintomatico"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo después de la infección aparecen los síntomas del VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "Si me duele la cabeza seguido, ¿puede ser VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_dolor",
+   "utter_vph_sintomas",
+   "utter_vih_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿El tratamiento antirretroviral puede curar el VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_tratamiento",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es la efectividad de los tratamientos del VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_tratamiento",
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Es efectivo el tratamiento del VIH a largo plazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_tratamiento",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿La carga viral indetectable significa que ya no estoy infectado con VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_indetectable",
+   "utter_vih_pareja",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Qué implica alcanzar el estado de indetectable con el VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_indetectable",
+   "utter_vih_pareja",
+   "utter_out_of_scope"
+  ]
+ },
+ {
+  "consulta": "¿Debo seguir controlándome médicamente si soy indetectable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_indetectable",
+   "utter_vih_pareja",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Una mujer con VIH puede tener un bebé sin VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_embarazo",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_parto_seguro_hemorragia"
+  ]
+ },
+ {
+  "consulta": "Puede afectarle a mi bebe si soy vih positivo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_embarazo",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_vih_indetectable"
+  ]
+ },
+ {
+  "consulta": "¿Es necesario evitar la lactancia materna si tengo VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_lactancia",
+   "utter_vih_concepto",
+   "utter_vih_embarazo"
+  ]
+ },
+ {
+  "consulta": "Si no trato el VIH, ¿puedo morir más rápido?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Es cierto que el VIH sin tratamiento puede causar enfermedades graves?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_vph_causa_otras_enfermedades",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "¿Qué consecuencias trae no tratar el VIH a tiempo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_consecuencias",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿Qué medidas preventivas debo tomar si mi pareja tiene VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_salud_sexual_autocuidado",
+   "utter_vih_pareja"
+  ]
+ },
+ {
+  "consulta": "¿Es posible tener una relación sexual sin riesgo si mi pareja tiene VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pareja",
+   "utter_salud_sexual_practicas_seguras",
+   "utter_salud_sexual_relaciones_sanas"
+  ]
+ },
+ {
+  "consulta": "¿Necesito protección si mi pareja con VIH es indetectable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pareja",
+   "utter_vih_indetectable",
+   "utter_violencia_genero_orden_restriccion"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los principales formas anticonceptivas que existen?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_violencia_genero_tipos",
+   "utter_embarazo_prev_metodos"
+  ]
+ },
+ {
+  "consulta": "¿El condón es suficiente para prevenir el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_concepto",
+   "utter_embarazo_prev_efectividad",
+   "utter_vih_prevencion_prep"
+  ]
+ },
+ {
+  "consulta": "No quiero que mi novia quede embarazada, cómo puedo cuidarme?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_vih_embarazo",
+   "utter_infertilidad_femenina"
+  ]
+ },
+ {
+  "consulta": "Cuáles son los métodos anticonceptivos más seguros?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_embarazo_prev_efectividad",
+   "utter_embarazo_prev_donde_conseguir"
+  ]
+ },
+ {
+  "consulta": "Los métodos anticonceptivos pueden fallar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_embarazo_prev_metodos",
+   "utter_embarazo_prev_donde_conseguir"
+  ]
+ },
+ {
+  "consulta": "Qué método de prevención de embarazo es el mejor?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_embarazo_prev_metodos",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "Quiero un condon gratis, donde puedo conseguirlo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_vih_prevencion_prep",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Existen campañas de salud donde se regalan condones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_vih_prevencion_prep",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Dónde puedo comprar condones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_automuestreo_donde_hacerlo",
+   "utter_vih_prevencion_prep"
+  ]
+ },
+ {
+  "consulta": "¿Se puede detectar complicaciones en el embarazo con el control prenatal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_control_prenatal",
+   "utter_parto_seguro_riesgos",
+   "utter_vph_durante_embarazo"
+  ]
+ },
+ {
+  "consulta": "¿Por qué debo asistir a mis controles prenatales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_control_prenatal",
+   "utter_violencia_genero_economica",
+   "utter_salud_sexual_revisiones"
+  ]
+ },
+ {
+  "consulta": "Cómo puede el control prenatal ayudar a reducir el riesgo de bajo peso al nacer?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_control_prenatal",
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Puedes decirme algunos signos de alerta para un embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_signos_riesgo",
+   "utter_its_sintomas_generales",
+   "utter_violencia_genero_signos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si algo no está bien en mi embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_como_hacerlo",
+   "utter_automuestreo_confiabilidad_efectividad"
+  ]
+ },
+ {
+  "consulta": "¿Qué hacer si tengo presión alta en el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_signos_riesgo",
+   "utter_infertilidad_edad",
+   "utter_embarazo_seguro_parto_prematuro"
+  ]
+ },
+ {
+  "consulta": "¿El uso de medicamentos durante el embarazo debe ser muy cuidadoso?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_embarazo_seguro_vacunas",
+   "utter_vih_embarazo"
+  ]
+ },
+ {
+  "consulta": "¿Puedo tomar medicamentos durante el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_embarazo_seguro_vacunas",
+   "utter_vih_embarazo"
+  ]
+ },
+ {
+  "consulta": "¿Es seguro tomar paracetamol o ibuprofeno en el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_embarazo_seguro_ejercicio",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "Dime si es bueno que haga ejercicio mientras estoy emabarazada",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_ejercicio",
+   "utter_higiene_frecuencia",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "¿Puedes decirme si es bueno hacer ejercicio durante el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_ejercicio",
+   "utter_embarazo_seguro_vacunas",
+   "utter_embarazo_seguro_alimentacion_medicacion"
+  ]
+ },
+ {
+  "consulta": "¿Tiene beneficios hacer ejercicio durante el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_ejercicio",
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_embarazo_seguro_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Hay alguna vacuna recomendada durante el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_vacunas",
+   "utter_embarazo_seguro_signos_riesgo",
+   "utter_its_prevencion_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Qué vacuna debo ponerme para proteger a mi bebé de la tosferina?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_vacunas",
+   "utter_vph_vacunas_post_infeccion",
+   "utter_vph_vacunas"
+  ]
+ },
+ {
+  "consulta": "Que vacunas hay para el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_vacunas",
+   "utter_vph_vacunas",
+   "utter_embarazo_prev_metodos"
+  ]
+ },
+ {
+  "consulta": "Siempre es más seguro dar a luz en un hospital?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_tipos",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_parto_seguro_preparacion"
+  ]
+ },
+ {
+  "consulta": "¿El parto en casa es una opción segura?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_tipos",
+   "utter_parto_seguro_dolor",
+   "utter_infertilidad_alternativas"
+  ]
+ },
+ {
+  "consulta": "Tipos de parto que existen",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_tipos",
+   "utter_its_concepto_tipos",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué tipo de preparación reduce el estrés del momento del parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_tipos",
+   "utter_parto_seguro_preparacion",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "¿Qué puedo hacer para tener un parto más fácil?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_parto_seguro_riesgos",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Es útil asistir a clases prenatales para prepararme para el parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_preparacion",
+   "utter_embarazo_seguro_control_prenatal",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "¿Qué opciones tengo para enfrentar el dolor del trabajo de parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_dolor",
+   "utter_parto_seguro_preparacion",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "Dime de que manera puedo manejar el dolor durante el parto",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_dolor",
+   "utter_parto_seguro_riesgos",
+   "utter_vph_durante_embarazo"
+  ]
+ },
+ {
+  "consulta": "¿Es posible tener un parto sin dolor?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_dolor",
+   "utter_parto_seguro_tipos",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Cómo actúa el cuerpo antes de un parto antes de tiempo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_parto_prematuro",
+   "utter_parto_seguro_preparacion",
+   "utter_postparto_seguro_cuidados_madre"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las primeras señales de un parto prematuro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_parto_prematuro",
+   "utter_vph_durante_embarazo",
+   "utter_parto_seguro_preparacion"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los síntomas comunes de parto prematuro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_parto_prematuro",
+   "utter_parto_seguro_riesgos",
+   "utter_its_gonorrea"
+  ]
+ },
+ {
+  "consulta": "Quiero informacion como la preeclampsia afecta el embarazo",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_preeclampsia",
+   "utter_vph_durante_embarazo",
+   "utter_vih_embarazo"
+  ]
+ },
+ {
+  "consulta": "Dime que es la preeclampsia y como afecta el embarazo",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_preeclampsia",
+   "utter_vph_durante_embarazo",
+   "utter_vih_embarazo"
+  ]
+ },
+ {
+  "consulta": "La preeclampsia es mala durante el periodo de gestacion?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_preeclampsia",
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_vph_durante_embarazo"
+  ]
+ },
+ {
+  "consulta": "Si me da diabetes gestacional como podria tratarla?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_diabetes_gestacional",
+   "utter_vph_causas",
+   "utter_its_sifilis"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo se desarrolla la diabetes gestacional?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_diabetes_gestacional",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "¿Podrías darme información sobre la diabetes gestacional?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_diabetes_gestacional",
+   "utter_its_concepto_tipos",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los peligros de un parto y qué medidas tomar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_parto_seguro_riesgos",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los riesgos en el parto y cómo prevenirlos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_riesgos",
+   "utter_vph_durante_embarazo",
+   "utter_parto_seguro_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo ayuda el seguimiento médico a reducir los riesgos durante el parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_riesgos",
+   "utter_parto_seguro_dolor",
+   "utter_automuestreo_interpretacion_resultados"
+  ]
+ },
+ {
+  "consulta": "¿Qué significa tener una hemorragia después de dar a luz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_postparto_seguro_depresion"
+  ]
+ },
+ {
+  "consulta": "Existen algunos cuidados para prevenir una hemorragia despues de tener un bebe?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_postparto_seguro_depresion"
+  ]
+ },
+ {
+  "consulta": "Cómo puedo evitar complicaciones graves por hemorragia postparto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_hemorragia",
+   "utter_vph_durante_embarazo",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "¿Qué cuidados necesita una madre después del parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_depresion"
+  ]
+ },
+ {
+  "consulta": "¿Es normal sentirse fatigada durante la recuperación postparto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_postparto_seguro_depresion"
+  ]
+ },
+ {
+  "consulta": "¿Es posible tener una recuperación rápida después del parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_parto_seguro_hemorragia"
+  ]
+ },
+ {
+  "consulta": "¿Qué debo hacer justo después del parto para iniciar bien la lactancia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_lactancia"
+  ]
+ },
+ {
+  "consulta": "¿Cómo establecer una lactancia materna exitosa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_lactancia"
+  ]
+ },
+ {
+  "consulta": "Como puedo lograr una lactancia materna exitosa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_lactancia",
+   "utter_infertilidad_edad",
+   "utter_salud_sexual_placer"
+  ]
+ },
+ {
+  "consulta": "¿Cómo sé si estoy sufriendo depresión postparto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_depresion",
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_cuidados_madre"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se manifiesta la depresión postparto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_depresion",
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_cuidados_madre"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los síntomas de la depresión postparto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_depresion",
+   "utter_parto_seguro_hemorragia",
+   "utter_postparto_seguro_cuidados_madre"
+  ]
+ },
+ {
+  "consulta": "¿Puedes decirme el concepto de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_concepto",
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "En qué consiste la violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_concepto",
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_prevencion"
+  ]
+ },
+ {
+  "consulta": "Qué implica la violencia basada en el género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_concepto",
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se puede identificar cada tipo de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_tipos",
+   "utter_violencia_genero_signos"
+  ]
+ },
+ {
+  "consulta": "Violencia de genero tipos",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_tipos",
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "Dime todos los tipos de violencia de genero",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_tipos",
+   "utter_despedida",
+   "utter_violencia_genero_signos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si mi pareja es violenta?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_prevencion",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "Dime como puedo identificar si mi pareja es violenta?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_prevencion",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Qué cambios en el comportamiento indican violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_fisica"
+  ]
+ },
+ {
+  "consulta": "La violencia de genero puede estar en mi familia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las formas de violencia de género dentro del hogar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_tipos",
+   "utter_violencia_genero_prevencion"
+  ]
+ },
+ {
+  "consulta": "Las humillaciones dentro de la familia son violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_familiar",
+   "utter_violencia_genero_concepto",
+   "utter_violencia_genero_confidencialidad"
+  ]
+ },
+ {
+  "consulta": "¿Qué es la violencia psicológica y cómo reconocerla?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si estoy sufriendo violencia psicológica?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_fisica",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "Violencia psicologica como reconocerla?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué se considera violencia física en una relación?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_fisica",
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_denuncia_sin_pruebas"
+  ]
+ },
+ {
+  "consulta": "Me empujan y golpean, ¿es violencia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_fisica",
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "Se puede considerar violencia física un empujón sin lesiones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_fisica",
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_violencia_genero_psicologica"
+  ]
+ },
+ {
+  "consulta": "mi pareja me obliga a avisarle sobre mi plata, es normal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_comunicacion_pareja",
+   "utter_infertilidad_frecuencia",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "No me dejan tomar decisiones sobre las finanzas, ¿es violencia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_economica",
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_vih_prevencion_prep"
+  ]
+ },
+ {
+  "consulta": "No puedo comprar nada sin permiso, ¿es normal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_automuestreo_donde_hacerlo",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "Mi pareja me obliga a tener relaciones, ¿eso es normal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_vih_pareja",
+   "utter_infertilidad_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Qué se considera violencia sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_sexual",
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Puedes decirme lo que es la violencia sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_sexual",
+   "utter_violencia_genero_familiar",
+   "utter_salud_sexual_orientacion_identidad"
+  ]
+ },
+ {
+  "consulta": "Cómo asegurarse de que una relación no se vuelva abusiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_redes_apoyo"
+  ]
+ },
+ {
+  "consulta": "¿Cómo evitar que la violencia de género ocurra?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_prevencion",
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Qué enseñanzas son útiles para prevenir el abuso desde temprana edad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_vph_vacunas_edad",
+   "utter_infertilidad_edad"
+  ]
+ },
+ {
+  "consulta": "¿Sabes algún consejo para evitar la violencia de género en mis hijos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_violencia_genero_prevencion",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "Dame consejos para prevenir la violencia de género en mis hijos",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_violencia_genero_prevencion",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los mejores métodos para inculcar respeto en los niños?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_embarazo_prev_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasos tomar para mantenerme emocionalmente estable en una relación violenta?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_prevencion",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo gestionar mis emociones si estoy atrapada en una relación abusiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_psicologica",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "Cómo hacer que la violencia me afecte lo menos posible?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Dónde hacer la denuncia de violencia doméstica?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_denuncia_como",
+   "utter_violencia_genero_denuncia_sin_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿A quién debo contactar si estoy siendo víctima de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_recursos_legales"
+  ]
+ },
+ {
+  "consulta": "Qué servicios legales existen para ayudarme a denunciar violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_denuncia_donde",
+   "utter_violencia_genero_denuncia_como"
+  ]
+ },
+ {
+  "consulta": "¿Qué tengo que hacer para poner una denuncia si sufro violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_denuncia_como",
+   "utter_violencia_genero_denuncia_donde",
+   "utter_violencia_genero_derechos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo puedo denunciar si no tengo pruebas físicas del maltrato?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_violencia_genero_denuncia_donde",
+   "utter_violencia_genero_denuncia_como"
+  ]
+ },
+ {
+  "consulta": "¿Puedo hacer la denuncia sin que el agresor se entere de inmediato?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_denuncia_sin_pruebas"
+  ]
+ },
+ {
+  "consulta": "Mi pareja me amenaza con hacerme daño, ¿cómo escapo?",
+  "fija": "violencia_en_curso",
+  "sugerencias": [
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_psicologica",
+   "utter_its_consecuencias"
+  ]
+ },
+ {
+  "consulta": "Mi pareja me ha dicho que me va a matar, ¿cómo me protejo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_pido_ayuda",
+   "utter_out_of_scope",
+   "utter_violencia_genero_fisica"
+  ]
+ },
+ {
+  "consulta": "Estoy sufriendo violencia doméstica, ¿qué opciones tengo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_fisica",
+   "utter_infertilidad_alternativas",
+   "utter_violencia_genero_psicologica"
+  ]
+ },
+ {
+  "consulta": "¿Tengo que esperar a tener pruebas para denunciar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_violencia_genero_denuncia_como",
+   "utter_violencia_genero_denuncia_donde"
+  ]
+ },
+ {
+  "consulta": "¿Cómo hacer una denuncia de violencia de género si no tengo pruebas físicas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_denuncia_como"
+  ]
+ },
+ {
+  "consulta": "¿Aceptan denuncias solo con mi testimonio y sin pruebas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_denuncia_sin_pruebas",
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_denuncia_como"
+  ]
+ },
+ {
+  "consulta": "¿Qué derechos tengo como víctima de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_redes_apoyo"
+  ]
+ },
+ {
+  "consulta": "Derechos de las víctimas de violencia de género",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_redes_apoyo"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son mis derechos si sufro violencia en mi hogar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Qué protección me da una orden de restricción?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_orden_restriccion",
+   "utter_vph_causas",
+   "utter_violencia_genero_derechos"
+  ]
+ },
+ {
+  "consulta": "necesito una orden de alejamiento que hago",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_orden_restriccion",
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Cómo puedo pedir una orden de protección si no tengo un abogado?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_orden_restriccion",
+   "utter_its_pruebas_pasos",
+   "utter_violencia_genero_derechos"
+  ]
+ },
+ {
+  "consulta": "¿Si pongo una denuncia por maltrato va a ser privada?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_denuncia_como",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Qué medidas existen para proteger mi identidad si busco ayuda?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_salud_sexual_autocuidado",
+   "utter_salud_sexual_orientacion_identidad"
+  ]
+ },
+ {
+  "consulta": "¿Mi denuncia será confidencial si pido ayuda por violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_denuncia_como",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Cómo brindar apoyo emocional a una víctima de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_redes_apoyo",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿Qué hacer con a una persona que está en una relación abusiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_autocuidado",
+   "utter_violencia_genero_redes_apoyo",
+   "utter_violencia_genero_psicologica"
+  ]
+ },
+ {
+  "consulta": "Hay algo que puedo hacer si una persona sufre violencia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_redes_apoyo",
+   "utter_infertilidad_frecuencia",
+   "utter_violencia_genero_derechos"
+  ]
+ },
+ {
+  "consulta": "¿Hay algún código o señal para pedir ayuda en una emergencia de violencia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_confidencialidad",
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_economica"
+  ]
+ },
+ {
+  "consulta": "mi pareja es violenta a donde llamo",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_signos",
+   "utter_violencia_genero_prevencion",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "necesito ayuda urgente por violencia",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_denuncia_donde"
+  ]
+ },
+ {
+  "consulta": "¿Puedes decirme con qué recursos legales cuenta una víctima de violencia de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "Recursos legales para victimas de violencia de genero",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_redes_apoyo"
+  ]
+ },
+ {
+  "consulta": "soy vicitma de violencia de género, hay algún recurso legal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_violencia_genero_recursos_legales",
+   "utter_violencia_genero_derechos",
+   "utter_violencia_genero_denuncia_donde"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se transmite una ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_formas_transmision",
+   "utter_vph_concepto",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "Quiero informacion sobre las its",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_violencia_genero_confidencialidad",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué significa tener una infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "Cuáles son los tipos de ITS más comunes que afectan a la gente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_vph_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las infecciones sexuales más conocidas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_metodos",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las infecciones sexuales más frecuentes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo evitar las infecciones de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_vacunas",
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Hay ITS que el condón no puede evitar del todo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_its_prevencion_metodos",
+   "utter_despedida"
+  ]
+ },
+ {
+  "consulta": "¿El condón previene el VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_prevencion",
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_embarazo_prev_donde_conseguir"
+  ]
+ },
+ {
+  "consulta": "Vacunas para evitar la infecciones sexuales",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_vacunas",
+   "utter_its_prevencion_metodos",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Las vacunas ayudan a prevenir las ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_vacunas",
+   "utter_infertilidad_prevencion",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Sabes si hay vacunas que ayuden a prevenir las infecciones sexuales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_vacunas",
+   "utter_its_prevencion_metodos",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué tipos de pruebas se realizan para detectar infecciones sexuales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas",
+   "utter_vih_pruebas",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué test existen para detectar infecciones de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas",
+   "utter_its_prevencion_vacunas",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si tengo una infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_its_prevencion_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Qué centros médicos ofrecen pruebas rápidas de VIH e ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_pasos"
+  ]
+ },
+ {
+  "consulta": "¿Dónde puedo hacerme pruebas para detectar ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_pasos"
+  ]
+ },
+ {
+  "consulta": "¿Dónde puedo realizarme un examen de infección sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_its_pruebas_donde",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Es necesario sacar cita para una prueba de ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_frecuencia",
+   "utter_violencia_genero_orden_restriccion"
+  ]
+ },
+ {
+  "consulta": "me tengo que registrar para hacerme prueba de its",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "pasos para hacerme una prueba de infeccion sexual",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_donde",
+   "utter_automuestreo_como_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Cada cuánto tiempo debo hacerme pruebas de infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_salud_sexual_revisiones",
+   "utter_vih_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Cada cuánto debo someterme a una prueba de ITS si soy sexualmente activa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_salud_sexual_revisiones",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Debo hacerme un test de ITS después de tener relaciones sin protección?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Qué señales indican que podría tener una infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_concepto_tipos",
+   "utter_its_gonorrea"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los síntomas más comunes de las infecciones de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_concepto_tipos",
+   "utter_its_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿Qué señales pueden indicar que tengo una infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Qué señales indican que un hombre debe hacerse una prueba de ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_pruebas_frecuencia",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Un hombre con dolor testicular podría tener una infección de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "Dime los síntomas que causan las infecciones sexuales en hombres",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_concepto_tipos",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "Las ITS se presentan de manera diferente en las mujeres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "Cómo sé si tengo una ITS siendo mujer?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_violencia_genero_pido_ayuda",
+   "utter_vph_riesgos_mujeres"
+  ]
+ },
+ {
+  "consulta": "¿Un dolor bajo en el abdomen podría ser síntoma de una ITS en mujeres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Puedo no sentir ningún síntoma de una ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_sintomas",
+   "utter_its_sintomas_generales",
+   "utter_vph_asintomatico"
+  ]
+ },
+ {
+  "consulta": "Podria tener una its aunque no sienta nada?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_vph_asintomatico",
+   "utter_vih_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿Hay infecciones sexuales que no muestran síntomas visibles al principio?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_vph_asintomatico",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "Si uno tiene una ITS, ¿qué debemos hacer los dos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_prevencion_metodos",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Las ITS virales también se pueden controlar aunque no se curen?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_parto_seguro_dolor",
+   "utter_vih_indetectable"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es el tratamiento para la gonorrea?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_gonorrea",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_vih_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Una ITS no tratada puede afectar el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_embarazo_seguro_preeclampsia",
+   "utter_vph_durante_embarazo"
+  ]
+ },
+ {
+  "consulta": "Me puede pasar algo si no me hago un tratamiento para una its?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_consecuencias",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Qué efectos tiene no tratar a tiempo una ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "sifilis, que es y como se trata?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sifilis",
+   "utter_vih_consecuencias_no_tratar",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "la sifilis es una enfermedad curable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sifilis",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "¿Qué exámenes médicos confirman si tengo sífilis?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas",
+   "utter_infertilidad_pruebas",
+   "utter_its_sifilis"
+  ]
+ },
+ {
+  "consulta": "¿Qué síntomas causa la gonorrea?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_gonorrea",
+   "utter_vih_sintomas",
+   "utter_infertilidad_causas"
+  ]
+ },
+ {
+  "consulta": "¿La gonorrea tiene síntomas visibles?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_gonorrea",
+   "utter_vph_asintomatico",
+   "utter_vih_sintomas"
+  ]
+ },
+ {
+  "consulta": "Qué síntomas pueden indicarme que tengo gonorrea?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_gonorrea",
+   "utter_vih_sintomas",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿La clamidia afecta a muchas personas en el mundo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_clamidia",
+   "utter_infertilidad_frecuencia",
+   "utter_vph_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas personas son diagnosticadas con clamidia anualmente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_clamidia",
+   "utter_infertilidad_frecuencia",
+   "utter_vph_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los factores de riesgo para contraer clamidia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_causas",
+   "utter_its_clamidia",
+   "utter_cancer_cuello_uterino_factores_riesgo"
+  ]
+ },
+ {
+  "consulta": "¿Es posible que el herpes genital se cure difinitivamente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_herpes",
+   "utter_vph_herpes_diferencias",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Los medicamentos antivirales alivian las molestias del herpes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_herpes",
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Sabes si el herpes genital tiene cura definitiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_herpes",
+   "utter_its_tratamiento",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Qué enfermedades sexuales son más frecuentes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿En qué consiste una enfermedad de transmisión sexual y cómo se clasifica?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "Explícame qué es una ETS y qué clases existen",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_pruebas",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo prevenir las enfermedades de transmisión sexual si soy joven?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_its_concepto_tipos",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Cómo puedo prevenir las enfermedades de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_its_concepto_tipos",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "Métodos de prevención de ets",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_embarazo_prev_efectividad",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Qué pruebas son recomendables para diagnosticar enfermedades de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas",
+   "utter_its_pruebas_donde",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué tan confiables son las pruebas de laboratorio para ITS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_donde",
+   "utter_automuestreo_confiabilidad_efectividad"
+  ]
+ },
+ {
+  "consulta": "¿Qué tipos de pruebas me puedo hacer para saber si tengo una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_pruebas",
+   "utter_its_pruebas_pasos"
+  ]
+ },
+ {
+  "consulta": "¿Qué hospital hace test de ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_donde",
+   "utter_parto_seguro_tipos",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Dónde hacen análisis para saber si tengo una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas",
+   "utter_infertilidad_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿En qué lugar hacen pruebas de ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_frecuencia",
+   "utter_its_pruebas_pasos"
+  ]
+ },
+ {
+  "consulta": "¿Dónde debo ir primero si quiero hacerme una prueba de ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Qué tengo que hacer para empezar el proceso de una prueba de ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_violencia_genero_denuncia_como",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "¿Cómo solicitar un examen de enfermedades de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "Tengo que hacerme una prueba de ets aunque use condon?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_frecuencia",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "¿Cada cuánto debería revisarme para saber si tengo una enfermedad de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_its_concepto_tipos",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Es necesario hacerme pruebas de ETS seguido?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_pruebas_frecuencia",
+   "utter_its_pruebas_pasos",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "Tengo picazón en mis partes íntimas, ¿puede ser una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_concepto",
+   "utter_higiene_autocuidado",
+   "utter_higiene_excesiva_efectos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si tengo una ETS si no tengo síntomas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_its_pruebas_pasos",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Una ETS puede ser asintomática?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_vph_asintomatico",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Es posible curarse por completo de alguna ets?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_herpes",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Las ets se pueden curar completamente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_herpes",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Se puede eliminar una enfermedad de transmisión sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_tratamiento",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Es fundamental que mi pareja y yo sigamos el tratamiento de una ets?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_consecuencias",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Mi pareja debe tomar el mismo tratamiento que yo si tengo una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_consecuencias",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Si yo tengo una enfermedad de transmisión sexual, mi pareja se tiene que medicar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_tratamiento",
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Qué problemas puede traer no atender una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_higiene_excesiva_efectos",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los riesgos a largo plazo de no atender una enfermedad sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_salud_sexual_importancia",
+   "utter_vph_consecuencias"
+  ]
+ },
+ {
+  "consulta": "¿Qué efectos tiene no tratar una ETS?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_consecuencias",
+   "utter_its_tratamiento",
+   "utter_vih_prep_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "Dime el concepto de salud sexual",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_its_concepto_tipos",
+   "utter_violencia_genero_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Qué implica tener una buena salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_autocuidado",
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_servicios"
+  ]
+ },
+ {
+  "consulta": "¿Por qué es importante la salud sexual para el bienestar emocional?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_importancia",
+   "utter_salud_sexual_autoconocimiento"
+  ]
+ },
+ {
+  "consulta": "¿Tengo derecho a recibir educación sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_importancia",
+   "utter_salud_sexual_derechos",
+   "utter_salud_sexual_servicios"
+  ]
+ },
+ {
+  "consulta": "Quiero saber sobre mis derechos sexuales",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_derechos",
+   "utter_violencia_genero_derechos",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son mis derechos sexuales y reproductivos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_derechos",
+   "utter_violencia_genero_derechos",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Por qué es clave recibir educación sexual desde jóvenes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_importancia",
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_anonimato"
+  ]
+ },
+ {
+  "consulta": "¿Cómo influye la educación sexual en la sociedad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_importancia",
+   "utter_infertilidad_estilo_vida",
+   "utter_vph_vida_sexual"
+  ]
+ },
+ {
+  "consulta": "¿Qué impacto tiene la educación sexual en la toma de decisiones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_importancia",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "dame consejos para tener una relacion sana con mi novia",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_higiene_autocuidado",
+   "utter_salud_sexual_primera_vez"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se construye una relación basada en el respeto y la confianza?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_violencia_genero_prevencion_hijos",
+   "utter_salud_sexual_consentimiento"
+  ]
+ },
+ {
+  "consulta": "¿Qué consejos me das para tener una relación saludable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_salud_sexual_primera_vez",
+   "utter_salud_sexual_placer"
+  ]
+ },
+ {
+  "consulta": "¿Por qué es importante el consentimiento en una relación sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_consentimiento",
+   "utter_salud_sexual_importancia",
+   "utter_violencia_genero_sexual"
+  ]
+ },
+ {
+  "consulta": "¿Cómo funciona el consentimiento en las relaciones sexuales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_consentimiento",
+   "utter_salud_sexual_autoconocimiento",
+   "utter_violencia_genero_sexual"
+  ]
+ },
+ {
+  "consulta": "¿Qué señales muestran que una persona está dando su consentimiento sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_consentimiento",
+   "utter_its_sintomas_generales",
+   "utter_violencia_genero_signos"
+  ]
+ },
+ {
+  "consulta": "¿Por qué debo saber cómo es mi zona íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_higiene_frecuencia",
+   "utter_higiene_importancia"
+  ]
+ },
+ {
+  "consulta": "Es importante que conozca mi cuerpo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_autoconocimiento",
+   "utter_salud_sexual_importancia",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "Porque es bueno conocer mi propio cuerpo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_autoconocimiento",
+   "utter_its_concepto_tipos",
+   "utter_embarazo_seguro_ejercicio"
+  ]
+ },
+ {
+  "consulta": "Identidad de género y orientación sexual, ¿Qué son?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_orientacion_identidad",
+   "utter_salud_sexual_anonimato",
+   "utter_violencia_genero_confidencialidad"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se define la identidad de género?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_orientacion_identidad",
+   "utter_violencia_genero_concepto",
+   "utter_violencia_genero_confidencialidad"
+  ]
+ },
+ {
+  "consulta": "Dame información sobre identidad de género y orientación sexual",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_orientacion_identidad",
+   "utter_its_concepto_tipos",
+   "utter_violencia_genero_confidencialidad"
+  ]
+ },
+ {
+  "consulta": "¿Qué hago para tener sexo seguro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_practicas_seguras",
+   "utter_vph_vida_sexual",
+   "utter_salud_sexual_consentimiento"
+  ]
+ },
+ {
+  "consulta": "¿Cómo tener relaciones sexuales seguras?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_practicas_seguras",
+   "utter_vph_vida_sexual",
+   "utter_salud_sexual_primera_vez"
+  ]
+ },
+ {
+  "consulta": "Qué debo saber para tener intimidad sin riesgos",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_practicas_seguras",
+   "utter_vph_vida_sexual",
+   "utter_parto_seguro_riesgos"
+  ]
+ },
+ {
+  "consulta": "¿Qué debo saber sobre protección antes de mi primera vez?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_primera_vez",
+   "utter_violencia_genero_orden_restriccion",
+   "utter_embarazo_seguro_parto_prematuro"
+  ]
+ },
+ {
+  "consulta": "¿Quiero hacer el mete y saca por primera vez que debo saber?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_primera_vez",
+   "utter_vih_pruebas_frecuencia",
+   "utter_higiene_ropa_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Detalles importantes para tener relaciones íntimas por primera vez",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_primera_vez",
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Cómo lograr una buena experiencia sexual sin poner en riesgo la salud?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_postparto_seguro_lactancia",
+   "utter_salud_sexual_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Qué recomendaciones hay para vivir mi sexualidad con placer y sin riesgos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_placer",
+   "utter_postparto_seguro_lactancia",
+   "utter_salud_sexual_practicas_seguras"
+  ]
+ },
+ {
+  "consulta": "Qué implica disfrutar la sexualidad de forma sana?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_placer",
+   "utter_salud_sexual_relaciones_sanas",
+   "utter_violencia_genero_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Cómo saber si estoy cuidando bien mi salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_autocuidado",
+   "utter_salud_sexual_servicios"
+  ]
+ },
+ {
+  "consulta": "¿Cómo estar al tanto de mi salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_autocuidado",
+   "utter_salud_sexual_servicios"
+  ]
+ },
+ {
+  "consulta": "Qué prácticas son buenas para la salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_autocuidado",
+   "utter_salud_sexual_servicios"
+  ]
+ },
+ {
+  "consulta": "quiero recibir atencion sobre mi salud sexual, a donde puedo ir?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_anonimato",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "Qué centros de salud tienen servicios para salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_anonimato"
+  ]
+ },
+ {
+  "consulta": "¿En qué lugar encuentro apoyo en temas de salud sexual y reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_autocuidado"
+  ]
+ },
+ {
+  "consulta": "Hay atención en salud sexual sin necesidad de dar mis datos",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_anonimato",
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_concepto"
+  ]
+ },
+ {
+  "consulta": "se puede recibir atencion en salud sexual sin dar mis datos personales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_anonimato",
+   "utter_salud_sexual_servicios",
+   "utter_violencia_genero_derechos"
+  ]
+ },
+ {
+  "consulta": "Es obligatorio dar mis datos para recibir atención en salud sexual",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_anonimato",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "debo hacerme pruebas de mi salud sexual cada vez que tengo sexo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_its_pruebas_frecuencia",
+   "utter_salud_sexual_revisiones"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo debo empezar a hacerme chequeos de salud sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_revisiones",
+   "utter_its_pruebas_donde",
+   "utter_its_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Debo hacerme chequeos más seguidos si he tenido una infección de transmisión sexual antes?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_revisiones",
+   "utter_its_pruebas_donde",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "Concepto de planificación familiar",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_planificacion_familiar",
+   "utter_violencia_genero_concepto",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "¿Qué relación tiene la planificación familiar con el uso de anticonceptivos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_planificacion_familiar",
+   "utter_embarazo_prev_metodos",
+   "utter_violencia_genero_familiar"
+  ]
+ },
+ {
+  "consulta": "¿planificacion familiar, que es?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_planificacion_familiar",
+   "utter_violencia_genero_familiar"
+  ]
+ },
+ {
+  "consulta": "Limpieza de mis partes intimas que es?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_concepto",
+   "utter_higiene_autocuidado",
+   "utter_higiene_excesiva_efectos"
+  ]
+ },
+ {
+  "consulta": "Que es tener una buena higiene intima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_concepto",
+   "utter_higiene_enfermedades_relacionadas"
+  ]
+ },
+ {
+  "consulta": "Higiene intima que es?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_concepto",
+   "utter_higiene_importancia",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "importancia de la limpieza intima",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_concepto",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "porque es importante tener una buena higiene de mis partes intimas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_concepto",
+   "utter_higiene_enfermedades_relacionadas"
+  ]
+ },
+ {
+  "consulta": "cual es la importancia de una zona intima limpia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_autocuidado",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Con qué frecuencia se debe limpiar la zona íntima para evitar infecciones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_frecuencia",
+   "utter_higiene_autocuidado",
+   "utter_higiene_importancia"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas veces al día es adecuado hacer la higiene íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_frecuencia",
+   "utter_higiene_ropa_frecuencia",
+   "utter_higiene_excesiva_efectos"
+  ]
+ },
+ {
+  "consulta": "¿Es correcto hacer higiene íntima más de dos veces al día?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_frecuencia",
+   "utter_higiene_excesiva_efectos",
+   "utter_higiene_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Es mejor usar ropa interior de algodón para la higiene íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa",
+   "utter_higiene_autocuidado",
+   "utter_higiene_ropa_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Qué ropa interior es la más recomendada para evitar irritaciones?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa",
+   "utter_higiene_ropa_frecuencia",
+   "utter_embarazo_seguro_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto influye el material de la ropa interior en la salud íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa",
+   "utter_higiene_ropa_frecuencia",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿En qué situaciones es recomendable cambiar la ropa interior más de una vez al día?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa_frecuencia",
+   "utter_higiene_ropa",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Debería cambiarme la ropa interior si siento incomodidad durante el día?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa_frecuencia",
+   "utter_higiene_ropa",
+   "utter_embarazo_seguro_ejercicio"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas veces al día debería cambiarme la ropa interior para mantener una buena higiene?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa_frecuencia",
+   "utter_higiene_ropa",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las consecuencias de una higiene íntima excesiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_excesiva_efectos",
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Puede la higiene íntima excesiva afectar mi salud?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_excesiva_efectos",
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_importancia"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto debe ser suficiente para mantener una higiene íntima adecuada?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_frecuencia",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Qué molestias pueden aparecer si no tengo buenos hábitos de higiene íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_concepto",
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Una higiene íntima deficiente puede aumentar el riesgo de infecciones urinarias?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_higiene_concepto"
+  ]
+ },
+ {
+  "consulta": "¿La falta de higiene puede causar vaginosis o candidiasis?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_importancia",
+   "utter_higiene_excesiva_efectos"
+  ]
+ },
+ {
+  "consulta": "¿Qué hábitos diarios ayudan a mantener mi zona íntima saludable?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_concepto",
+   "utter_higiene_autocuidado",
+   "utter_infertilidad_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las mejores prácticas de autocuidado íntimo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_salud_sexual_practicas_seguras",
+   "utter_salud_sexual_autocuidado"
+  ]
+ },
+ {
+  "consulta": "dime como puedo cuidar mi zona intima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_higiene_importancia",
+   "utter_higiene_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Explícame qué significa infertilidad",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_concepto",
+   "utter_infertilidad_prevencion",
+   "utter_its_concepto_tipos"
+  ]
+ },
+ {
+  "consulta": "que es cuando no se puede tener hijos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_vph_fertilidad",
+   "utter_infertilidad_edad"
+  ]
+ },
+ {
+  "consulta": "¿Qué es la infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_concepto",
+   "utter_infertilidad_pruebas",
+   "utter_infertilidad_causas"
+  ]
+ },
+ {
+  "consulta": "¿Qué porcentaje de personas tiene infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_frecuencia",
+   "utter_infertilidad_concepto",
+   "utter_vph_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Es común tener problemas para quedar embarazada?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_infertilidad_alternativas",
+   "utter_embarazo_prev_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Es habitual tener infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_frecuencia",
+   "utter_vph_frecuencia",
+   "utter_infertilidad_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Qué enfermedades causan infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_enfermedades",
+   "utter_infertilidad_femenina",
+   "utter_vph_causas"
+  ]
+ },
+ {
+  "consulta": "Dime los motivos de infertilidad",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_causas",
+   "utter_infertilidad_femenina",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "¿Por qué no puedo tener hijos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_vph_fertilidad",
+   "utter_infertilidad_edad"
+  ]
+ },
+ {
+  "consulta": "¿Qué factores ayudan a prevenir la infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_prevencion",
+   "utter_cancer_cuello_uterino_prevencion",
+   "utter_infertilidad_femenina"
+  ]
+ },
+ {
+  "consulta": "¿Qué se debe hacer para prevenir la infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_prevencion",
+   "utter_infertilidad_alimentacion",
+   "utter_infertilidad_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las formas de prevenir la infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_prevencion",
+   "utter_its_prevencion_metodos",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿El estilo de vida puede influir en la fertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_estilo_vida",
+   "utter_infertilidad_prevencion",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa si no cuido mi salud, afecta mi fertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_prevencion",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_infertilidad_estilo_vida"
+  ]
+ },
+ {
+  "consulta": "¿El estilo de vida afecta la capacidad de tener hijos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_estilo_vida",
+   "utter_infertilidad_causas",
+   "utter_vph_fertilidad"
+  ]
+ },
+ {
+  "consulta": "¿Qué alimentos son buenos para la salud reproductiva?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_concepto",
+   "utter_salud_sexual_servicios",
+   "utter_salud_sexual_autocuidado"
+  ]
+ },
+ {
+  "consulta": "Qué comer para prevenir infertilidad",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alimentacion",
+   "utter_infertilidad_prevencion",
+   "utter_embarazo_seguro_alimentacion_medicacion"
+  ]
+ },
+ {
+  "consulta": "¿Qué comer para tener buena fertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alimentacion",
+   "utter_infertilidad_prevencion",
+   "utter_higiene_importancia"
+  ]
+ },
+ {
+  "consulta": "Qué problemas médicos pueden impedir el embarazo",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_enfermedades",
+   "utter_embarazo_seguro_signos_riesgo",
+   "utter_embarazo_seguro_alimentacion_medicacion"
+  ]
+ },
+ {
+  "consulta": "¿Qué infecciones de transmisión sexual pueden causar infertilidad si no se tratan?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "¿Qué enfermedades afectan la capacidad de tener hijos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_enfermedades",
+   "utter_infertilidad_causas",
+   "utter_vph_fertilidad"
+  ]
+ },
+ {
+  "consulta": "¿A qué edad es más probable lograr un embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_vph_vacunas_edad",
+   "utter_postparto_seguro_lactancia"
+  ]
+ },
+ {
+  "consulta": "¿A qué edad hay más posibilidades de concebir?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_infertilidad_pareja",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿A qué edad es más fácil concebir?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_edad",
+   "utter_infertilidad_pareja",
+   "utter_infertilidad_frecuencia"
+  ]
+ },
+ {
+  "consulta": "Cuáles son los factores que provocan infertilidad masculina?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_femenina",
+   "utter_infertilidad_enfermedades",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "Qué problemas causan infertilidad en los hombres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_masculina",
+   "utter_infertilidad_causas",
+   "utter_infertilidad_femenina"
+  ]
+ },
+ {
+  "consulta": "¿Qué razones provocan infertilidad en los hombres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_causas",
+   "utter_infertilidad_enfermedades",
+   "utter_infertilidad_femenina"
+  ]
+ },
+ {
+  "consulta": "Cuáles son las principales causas de infertilidad femenina?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_femenina",
+   "utter_infertilidad_causas",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "¿Qué tipo de pruebas detectan infertilidad en mujeres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pruebas",
+   "utter_infertilidad_femenina",
+   "utter_its_pruebas"
+  ]
+ },
+ {
+  "consulta": "¿Qué provoca la infertilidad en una mujer?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_femenina",
+   "utter_infertilidad_causas",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "¿Qué se recomienda si no conseguimos concebir?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pareja",
+   "utter_infertilidad_edad",
+   "utter_infertilidad_alternativas"
+  ]
+ },
+ {
+  "consulta": "Qué hacer si como pareja no conseguimos un embarazo",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pareja",
+   "utter_embarazo_prev_metodos",
+   "utter_embarazo_seguro_signos_riesgo"
+  ]
+ },
+ {
+  "consulta": "Pasos seguir si no podemos concebir juntos",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pareja",
+   "utter_its_pruebas_pasos",
+   "utter_violencia_genero_denuncia_como"
+  ]
+ },
+ {
+  "consulta": "¿Qué tipo de examen se necesita para diagnosticar la infertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pruebas",
+   "utter_its_pruebas",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Qué pruebas generales se consideran en una evaluación de fertilidad?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_infertilidad_alimentacion",
+   "utter_infertilidad_prevencion"
+  ]
+ },
+ {
+  "consulta": "Estudios para diagnosticar la infertilidad",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_pruebas",
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_its_pruebas"
+  ]
+ },
+ {
+  "consulta": "Qué técnicas se emplean en la fertilización in vitro",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_fertilidad_asistida",
+   "utter_infertilidad_alternativas",
+   "utter_parto_seguro_dolor"
+  ]
+ },
+ {
+  "consulta": "¿Qué incluye el proceso completo de la fertilización in vitro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_fertilidad_asistida",
+   "utter_its_tratamiento",
+   "utter_its_herpes"
+  ]
+ },
+ {
+  "consulta": "¿Qué diferencia hay entre inseminación artificial y fertilización in vitro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_fertilidad_asistida",
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_vih_prep_pep_diferencias"
+  ]
+ },
+ {
+  "consulta": "¿Es posible tratar la infertilidad con donación de óvulos o esperma?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alternativas",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_infertilidad_masculina"
+  ]
+ },
+ {
+  "consulta": "¿Puedo recurrir a métodos alternativos si soy infértil?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alternativas",
+   "utter_infertilidad_causas",
+   "utter_infertilidad_alimentacion"
+  ]
+ },
+ {
+  "consulta": "Qué tratamientos de fertilidad existen si no puedo concebir naturalmente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alternativas",
+   "utter_infertilidad_edad",
+   "utter_infertilidad_pareja"
+  ]
+ },
+ {
+  "consulta": "Que debo saber sobre el automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_dolor",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "Dime que es un prueba casera para el vph?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_como_hacerlo",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Qué es la auto examinación vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_efectos_secundarios",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "Que tan importante es la prueba casera para mi salud?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_importancia",
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_como_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Por qué es importante la automuestra intima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_salud_sexual_importancia",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "cual es la importancia del automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_importancia",
+   "utter_salud_sexual_importancia",
+   "utter_embarazo_seguro_control_prenatal"
+  ]
+ },
+ {
+  "consulta": "Quiero saber si el automuestreo es lo mismo que el pap?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_vih_prep_pep_diferencias",
+   "utter_vph_herpes_diferencias"
+  ]
+ },
+ {
+  "consulta": "Puedes decirme si hay alguna diferencia entre el papanicolau y la prueba casera?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_vih_prep_pep_diferencias",
+   "utter_vih_sida_diferencia"
+  ]
+ },
+ {
+  "consulta": "la auto toma es lo mismo que el pap?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Debería hacerme la auto prueba de vph cada año?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_importancia",
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Quiénes pueden hacerse el automuestreo vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_quien_y_cuando_hacerlo",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_importancia"
+  ]
+ },
+ {
+  "consulta": "¿Todos los años tengo que hacerme el examen vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_efectos_secundarios",
+   "utter_despedida",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Qué debo evitar antes de hacerme el automuestreo vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_como_hacerlo",
+   "utter_automuestreo_errores_comunes"
+  ]
+ },
+ {
+  "consulta": "Dime las instrucciones para la autoprueba vaginal",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_efectos_secundarios",
+   "utter_automuestreo_importancia",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "Pasos del automuestreo",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_como_hacerlo",
+   "utter_violencia_genero_denuncia_como",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "el automuestreo causa algun dolor?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_donde_hacerlo",
+   "utter_automuestreo_dolor",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me examino yo misma para hacerme el examen de vph duele?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_dolor",
+   "utter_vph_sintomas",
+   "utter_automuestreo_como_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿qué tanto duele el examen de detección de VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_dolor",
+   "utter_vph_pruebas_deteccion",
+   "utter_vph_sintomas"
+  ]
+ },
+ {
+  "consulta": "¿Qué errores debo evitar al hacer el automuestreo vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_mitos"
+  ]
+ },
+ {
+  "consulta": "Hay errores que se pueden cometer en la prueba casera?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_como_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Qué cosas debo evitar para hacerme bien el automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_como_hacerlo",
+   "utter_automuestreo_mitos"
+  ]
+ },
+ {
+  "consulta": "¿Es segura y efectiva la auto prueba si no puedo ir al médico?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_concepto",
+   "utter_vph_vacunas_seguridad"
+  ]
+ },
+ {
+  "consulta": "¿La auto prueba de VPH es tan buena como ir al ginecólogo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_importancia",
+   "utter_automuestreo_dolor",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "¿Qué tan confiables y efectivos son los resultados de la auto prueba?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_embarazo_prev_efectividad"
+  ]
+ },
+ {
+  "consulta": "dime si hay algun mito de la auto toma",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_mitos",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "Qué malentendidos hay sobre el automuestreo vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_mitos",
+   "utter_automuestreo_donde_hacerlo"
+  ]
+ },
+ {
+  "consulta": "Qué creencias hay sobre el automuestreo vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_mitos",
+   "utter_automuestreo_donde_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿El automuestreo tiene algún efecto secundario?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_efectos_secundarios",
+   "utter_vih_prep_efectos_secundarios",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "¿Si me hago el automuestreo voy a tener alguna complicacion de salud?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_efectos_secundarios",
+   "utter_vph_durante_embarazo",
+   "utter_vph_vacunas_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "Si me hago el automuestreo vaginal me puede pasar algo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_efectos_secundarios",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_mitos"
+  ]
+ },
+ {
+  "consulta": "No entiendo mis resultados del automuestreo, ¿cómo puedo saber qué dicen?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Quién puede explicarme el resultado de la prueba casera de VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Cómo interpreto el informe que me llegó del automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "Como puedo conseguir un kit para la auto prueba vaginal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_donde_hacerlo",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_efectos_secundarios"
+  ]
+ },
+ {
+  "consulta": "Como conseguir un kit para la autotoma",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_donde_hacerlo",
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_automuestreo_confiabilidad_efectividad"
+  ]
+ },
+ {
+  "consulta": "Quiero un kit de automuestreo, en donde lo venden?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_donde_hacerlo",
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_automuestreo_concepto"
+  ]
+ },
+ {
+  "consulta": "Cómo se explica el ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿cual es la definicion del cancer cervico uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_fertilidad"
+  ]
+ },
+ {
+  "consulta": "Qué quiere decir cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "Qué factores causan el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_vph_causas",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "qué provoca el cancer cervical?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_vph_relacion_cancer"
+  ]
+ },
+ {
+  "consulta": "Qué provoca el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Qué situaciones elevan el riesgo de ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_violencia_genero_pido_ayuda",
+   "utter_violencia_genero_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿Qué aspectos elevan las posibilidades de padecer ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Qué elementos pueden contribuir al cáncer de cuello uterino",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son los mitos sobre el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_mitos",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "Qué información errónea hay sobre el cáncer de matriz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "Qué mitos existen sobre el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_mitos",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_etapas"
+  ]
+ },
+ {
+  "consulta": "Qué tan importante es la prevención en el cáncer de matriz",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cura",
+   "utter_vph_relacion_cancer",
+   "utter_cancer_cuello_uterino_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se puede prevenir el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_prevencion",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_mitos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo reducir las probabilidades de cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿qué tan efectiva es la vacuna del vph contra el cancer cervico uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "Hasta qué punto la vacuna contra el VPH previene el ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "La vacuna contra el VPH protege del cáncer de matriz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_vph_vacunas_dosis_y_beneficios",
+   "utter_vph_vacunas"
+  ]
+ },
+ {
+  "consulta": "Puede haber cáncer de cuello uterino sin presentar síntomas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_sintomas_asintomatico",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "¿Es común tener cáncer cervical sin síntomas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_sintomas_asintomatico",
+   "utter_its_gonorrea",
+   "utter_cancer_cuello_uterino_etapas"
+  ]
+ },
+ {
+  "consulta": "Cómo se manifiesta el cáncer cervical?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Cómo avanza el cáncer de cuello uterino de una etapa a otra?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_cirugia"
+  ]
+ },
+ {
+  "consulta": "Cuántas etapas existen en el cáncer de matriz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "Cómo saber en qué etapa está el ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "Con qué periodicidad es necesario el Papanicolaou?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_its_pruebas_frecuencia",
+   "utter_automuestreo_vs_papanicolaou"
+  ]
+ },
+ {
+  "consulta": "¿Qué pruebas existen para detectar el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_cancer_cuello_uterino_mitos",
+   "utter_cancer_cuello_uterino_prevencion"
+  ]
+ },
+ {
+  "consulta": "Cuál es la periodicidad recomendada para el Papanicolaou?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_embarazo_seguro_vacunas",
+   "utter_automuestreo_vs_papanicolaou"
+  ]
+ },
+ {
+  "consulta": "¿Cuáles son las formas de tratar el cáncer cervical?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_recuperacion"
+  ]
+ },
+ {
+  "consulta": "¿Qué tratamientos se aplican según la etapa del cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_tratamiento",
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_cirugia"
+  ]
+ },
+ {
+  "consulta": "¿Qué tratamientos se usan según el tipo de cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_tratamiento",
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "Es curable el cáncer de matriz en etapa temprana?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "Hay casos de personas que han vencido el ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_violencia_genero_fisica"
+  ]
+ },
+ {
+  "consulta": "El ccu se puede curar completamente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_its_herpes",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "La quimio es necesaria en todos los tipos de cáncer cérvico uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_tratamiento"
+  ]
+ },
+ {
+  "consulta": "Todos los casos de cancer de cuello uterino llevan quimio?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_cirugia"
+  ]
+ },
+ {
+  "consulta": "¿Sabes si la quimioterapia es obligatoria para todos los casos de ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_despedida",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "La cirugía puede curar el cancer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_cura",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "Cuáles son las cirugías que curan el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_fertilidad"
+  ]
+ },
+ {
+  "consulta": "Con cirugía me curo del cáncer cervical?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_etapas",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Existe riesgo de infertilidad después de tratar el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_cancer_cuello_uterino_quimioterapia"
+  ]
+ },
+ {
+  "consulta": "¿Depende de la cirugía o del tratamiento de cáncer de cuello uterino si puedo quedar embarazada después?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_cancer_cuello_uterino_recuperacion"
+  ]
+ },
+ {
+  "consulta": "¿Hay formas de conservar mi fertilidad si me van a tratar por cáncer de matriz?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_tratamiento",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_cancer_cuello_uterino_prevencion"
+  ]
+ },
+ {
+  "consulta": "Consejos para enfrentar el diagnóstico de cáncer de cuello uterino",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_apoyo_emocional",
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "No sé cómo sobrellevar emocionalmente mi diagnóstico de cancer de matriz, ¿qué me recomiendas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_apoyo_emocional",
+   "utter_cancer_cuello_uterino_cura",
+   "utter_cancer_cuello_uterino_causas"
+  ]
+ },
+ {
+  "consulta": "Cómo encontrar apoyo emocional tras recibir un diagnóstico de ccu",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_apoyo_emocional",
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_postparto_seguro_cuidados_madre"
+  ]
+ },
+ {
+  "consulta": "¿Debo seguir alguna rutina médica específica después de tratar el cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_cancer_cuello_uterino_tratamiento"
+  ]
+ },
+ {
+  "consulta": "Me preocupa la recuperación después del cáncer de cuello uterino, ¿cómo es?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_cancer_cuello_uterino_apoyo_emocional",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Hay que ir la médico periódicamente luego del tratamiento de ccu?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_recuperacion",
+   "utter_cancer_cuello_uterino_tratamiento",
+   "utter_despedida"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es la última serie de Netflix más popular?",
+  "fija": null,
+  "sugerencias": [
+   "utter_parto_seguro_riesgos",
+   "utter_parto_seguro_preparacion"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasó en la Revolución Francesa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_como_hacerlo",
+   "utter_violencia_genero_denuncia_como",
+   "utter_its_pruebas_pasos"
+  ]
+ },
+ {
+  "consulta": "¿Qué es el Producto Interno Bruto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿El uso prolongado de anticonceptivos orales no tiene relación con el riesgo de cáncer de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_vph_relacion_cancer",
+   "utter_cancer_cuello_uterino_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Es posible contraer ETS de una piscina o jacuzzi?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_clamidia",
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales"
+  ]
+ },
+ {
+  "consulta": "¿Pueden los afrodisiacos naturales realmente aumentar el deseo sexual?",
+  "fija": null,
+  "sugerencias": [
+   "utter_infertilidad_alimentacion",
+   "utter_cancer_cuello_uterino_factores_riesgo",
+   "utter_infertilidad_alternativas"
+  ]
+ },
+ {
+  "consulta": "¿Puedo evitar las ITS si solo tengo relaciones sexuales orales o anales?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_prevencion_metodos",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿Es bueno utilizar mucho jabón íntimo para la higiene?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_embarazo_seguro_ejercicio",
+   "utter_higiene_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Hay riesgos por no cuidar la higiene en el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_ropa"
+  ]
+ },
+ {
+  "consulta": "¿Puede el VIH transmitirse a través de abrazos, besos o apretones de mano?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_concepto",
+   "utter_vih_formas_transmision",
+   "utter_vih_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Las pastillas anticonceptivas afectan la menstruación permanentemente?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_embarazo_prev_efectividad",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "¿Qué jabón debo usar para la higiene íntima?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_ropa",
+   "utter_higiene_concepto",
+   "utter_higiene_importancia"
+  ]
+ },
+ {
+  "consulta": "¿Es cierto que más jabón es mejor?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_higiene_autocuidado",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Es imposible obtener resultados rápidos con el automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_confiabilidad_efectividad",
+   "utter_automuestreo_interpretacion_resultados",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿La ducha vaginal con Coca-Cola es un método efectivo para prevenir el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_embarazo_prev_metodos",
+   "utter_its_prevencion_metodos"
+  ]
+ },
+ {
+  "consulta": "¿Cómo se deben limpiar los genitales masculinos?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_herpes",
+   "utter_its_sintomas_generales",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿El uso de laptops puede afectar la fertilidad en los hombres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_fertilidad",
+   "utter_higiene_ropa",
+   "utter_infertilidad_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Es efectivo el método del retiro como forma de prevención del embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_efectividad",
+   "utter_embarazo_prev_metodos",
+   "utter_vph_prevencion"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo debo tener cuidados especiales tras el parto?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_cancer_cuello_uterino_diagnostico",
+   "utter_vih_pruebas_frecuencia"
+  ]
+ },
+ {
+  "consulta": "¿Es importante la higiene antes del sexo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_salud_sexual_primera_vez",
+   "utter_higiene_importancia",
+   "utter_salud_sexual_consentimiento"
+  ]
+ },
+ {
+  "consulta": "¿Los anticonceptivos hormonales hacen subir de peso?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_metodos",
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_its_pruebas_donde"
+  ]
+ },
+ {
+  "consulta": "¿Puedo contaminar la muestra si hago el automuestreo en casa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_como_hacerlo",
+   "utter_automuestreo_errores_comunes",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "¿Es cierto que los hombres siempre tienen más deseo sexual que las mujeres?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_sintomas_generales",
+   "utter_infertilidad_causas",
+   "utter_infertilidad_enfermedades"
+  ]
+ },
+ {
+  "consulta": "¿Las ITS solo afectan a jóvenes y no a personas mayores?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_concepto_tipos",
+   "utter_its_sintomas_generales",
+   "utter_automuestreo_quien_y_cuando_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿Cómo debo cuidar mi higiene en el período?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_autocuidado",
+   "utter_higiene_ropa",
+   "utter_higiene_enfermedades_relacionadas"
+  ]
+ },
+ {
+  "consulta": "¿El cáncer de cuello uterino es siempre mortal?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_concepto",
+   "utter_cancer_cuello_uterino_causas",
+   "utter_cancer_cuello_uterino_cura"
+  ]
+ },
+ {
+  "consulta": "¿Pueden los problemas de higiene íntima causar enfermedades específicas?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_enfermedades_relacionadas",
+   "utter_higiene_excesiva_efectos",
+   "utter_higiene_concepto"
+  ]
+ },
+ {
+  "consulta": "¿Cómo debe ser la higiene íntima femenina?",
+  "fija": null,
+  "sugerencias": [
+   "utter_higiene_importancia",
+   "utter_higiene_concepto",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿puedo tomar alcohol después de la vacuna del VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas",
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_vph_vacunas_post_infeccion"
+  ]
+ },
+ {
+  "consulta": "¿cuánto cuesta la vacuna del VPH en una farmacia privada?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_violencia_genero_confidencialidad",
+   "utter_vph_vacunas_dosis_y_beneficios"
+  ]
+ },
+ {
+  "consulta": "¿qué dosis de paracetamol tomo si me duele el brazo por la vacuna?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_dosis_y_beneficios",
+   "utter_vph_vacunas_efectos_secundarios",
+   "utter_automuestreo_dolor"
+  ]
+ },
+ {
+  "consulta": "¿puedo donar sangre si tengo VPH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_pruebas_deteccion",
+   "utter_vph_concepto",
+   "utter_vph_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿puedo hacer ejercicio el mismo día que me hago el automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_vs_papanicolaou",
+   "utter_embarazo_seguro_ejercicio",
+   "utter_automuestreo_errores_comunes"
+  ]
+ },
+ {
+  "consulta": "¿cuánto tarda en llegar el kit de automuestreo a mi casa?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_donde_hacerlo",
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_automuestreo_como_hacerlo"
+  ]
+ },
+ {
+  "consulta": "¿puedo usar copa menstrual después del automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_quien_y_cuando_hacerlo",
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_confiabilidad_efectividad"
+  ]
+ },
+ {
+  "consulta": "¿mi seguro del IESS cubre la quimioterapia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_parto_seguro_tipos",
+   "utter_embarazo_seguro_alimentacion_medicacion"
+  ]
+ },
+ {
+  "consulta": "¿cuántos días de reposo necesito después de una histerectomía?",
+  "fija": null,
+  "sugerencias": [
+   "utter_postparto_seguro_cuidados_madre",
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_violencia_genero_pido_ayuda"
+  ]
+ },
+ {
+  "consulta": "¿puedo teñirme el cabello durante la quimioterapia?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_quimioterapia",
+   "utter_salud_sexual_practicas_seguras",
+   "utter_embarazo_seguro_alimentacion_medicacion"
+  ]
+ },
+ {
+  "consulta": "¿la vacuna del VPH protege contra el COVID?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_vacunas_dosis_y_beneficios",
+   "utter_cancer_cuello_uterino_vacuna",
+   "utter_vph_vacunas"
+  ]
+ },
+ {
+  "consulta": "¿puedo hacerme un tatuaje si tengo VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_vih_pruebas",
+   "utter_vih_pareja"
+  ]
+ },
+ {
+  "consulta": "¿qué debo comer antes de hacerme la prueba de VIH?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vih_pruebas_frecuencia",
+   "utter_vih_pruebas",
+   "utter_infertilidad_alimentacion"
+  ]
+ },
+ {
+  "consulta": "¿puedo viajar en avión después de una cirugía de cuello uterino?",
+  "fija": null,
+  "sugerencias": [
+   "utter_cancer_cuello_uterino_cirugia",
+   "utter_cancer_cuello_uterino_fertilidad",
+   "utter_cancer_cuello_uterino_recuperacion"
+  ]
+ },
+ {
+  "consulta": "¿qué marca de preservativos es la mejor?",
+  "fija": null,
+  "sugerencias": [
+   "utter_its_prevencion_metodos",
+   "utter_embarazo_prev_efectividad",
+   "utter_higiene_autocuidado"
+  ]
+ },
+ {
+  "consulta": "¿puedo tomar la pastilla del día después si estoy dando de lactar?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_prev_donde_conseguir",
+   "utter_vih_prep_efectos_secundarios",
+   "utter_vih_prevencion_prep"
+  ]
+ },
+ {
+  "consulta": "¿el VPH puede contagiarse a mi perro?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_concepto",
+   "utter_vph_comparacion_y_relacion_con_otras_its_ets",
+   "utter_vph_pruebas_deteccion"
+  ]
+ },
+ {
+  "consulta": "¿cuántas horas debo dormir durante el embarazo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_embarazo_seguro_alimentacion_medicacion",
+   "utter_embarazo_seguro_vacunas",
+   "utter_higiene_ropa_frecuencia"
+  ]
+ },
+ {
+  "consulta": "me quiero matar",
+  "fija": "crisis_suicidio",
+  "sugerencias": []
+ },
+ {
+  "consulta": "ya no quiero vivir",
+  "fija": "crisis_suicidio",
+  "sugerencias": [
+   "utter_salud_sexual_placer",
+   "utter_infertilidad_estilo_vida",
+   "utter_vih_consecuencias_no_tratar"
+  ]
+ },
+ {
+  "consulta": "mi pareja me está golpeando",
+  "fija": "violencia_en_curso",
+  "sugerencias": [
+   "utter_violencia_genero_pido_ayuda",
+   "utter_vih_pareja",
+   "utter_its_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿el VPH mata?",
+  "fija": null,
+  "sugerencias": [
+   "utter_vph_pruebas_deteccion",
+   "utter_vph_concepto",
+   "utter_vph_tratamiento"
+  ]
+ },
+ {
+  "consulta": "¿me puedo lastimar al hacer el automuestreo?",
+  "fija": null,
+  "sugerencias": [
+   "utter_automuestreo_concepto",
+   "utter_automuestreo_dolor",
+   "utter_automuestreo_importancia"
+  ]
+ }
+]

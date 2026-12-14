@@ -107,7 +107,7 @@ class _ChatbotPageState extends State<Chat> {
       botones = respuesta.quickReplies();
     } on ChatbotException catch (e) {
       respuestaBot = {"text": e.mensaje, "isBot": true};
-      // Si el asistente no responde, se ofrecen las respuestas sin conexión (offline_messages.json).
+      // Si el asistente no responde, se ofrecen las FAQ validadas sin conexión (faq_offline.json).
       if (e.servicioCaido) {
         botones = [
           {"title": _verSinConexion, "payload": ""}

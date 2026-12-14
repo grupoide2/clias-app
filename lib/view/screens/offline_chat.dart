@@ -1,127 +1,162 @@
-import 'dart:async';
-import 'dart:convert';
-
 import 'package:chatbot/model/requests/message_request.dart';
+import 'package:chatbot/service/faq_offline.dart';
 import 'package:chatbot/view/widgets/utils.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 
+/// Chat sin conexión con las FAQ validadas (assets/faq_offline.json).
+///
+/// La usuaria puede escribir o navegar por temas. Sin conexión no hay embeddings y la búsqueda
+/// por palabras no es lo bastante precisa para responder directo, así que se ofrecen las mejores
+/// preguntas como botones y ella elige. Crisis y violencia se revisan antes que nada.
 class OfflineChat extends StatefulWidget {
   /// true: la usuaria no tiene internet. false: hay internet, pero el asistente no responde.
   final bool sinInternet;
 
-  const OfflineChat({super.key, this.sinInternet = true});
+  /// Para las pruebas; en la app se carga desde los assets.
+  final Future<FaqOffline> Function()? cargarFaq;
+
+  const OfflineChat({super.key, this.sinInternet = true, this.cargarFaq});
 
   @override
-  State<OfflineChat> createState() => _ChatbotPageState();
+  State<OfflineChat> createState() => _OfflineChatState();
 }
 
-class _ChatbotPageState extends State<OfflineChat> {
-  final focusNode = FocusNode();
-  final List<Map<String, dynamic>> _messages = [];
-  Map<String, dynamic> offlineMessages = {};
+enum _Accion { respuesta, tema, temas, detalle }
 
-  bool _isLoading = false;
-  int _loadingIndex = 0;
-  Timer? _loadingTimer;
-  List<Map<String, dynamic>>? _quickReplies = [
-    {"title": "¿Qué es el VPH?", "payload": ""},
-    {"title": "¿Qué es el Cáncer de Cuello Uterino?", "payload": ""},
-    {"title": "¿Qué es el Automuestreo?", "payload": ""},
-    {"title": "Violencia de Género", "payload": ""}
-  ];
+class _Boton {
+  final String titulo;
+  final _Accion accion;
+  final RespuestaOffline? respuesta;
+  final TemaOffline? tema;
+  final String? detalle;
+
+  const _Boton(this.titulo, this.accion, {this.respuesta, this.tema, this.detalle});
+}
+
+class _OfflineChatState extends State<OfflineChat> {
+  static const int _temasIniciales = 4;
+
+  final TextEditingController _controller = TextEditingController();
+  final List<Map<String, dynamic>> _messages = [];
+  List<_Boton>? _botones;
+  FaqOffline? _faq;
+  bool _errorCarga = false;
 
   @override
   void initState() {
     super.initState();
-    loadChatRules();
-    _messages.add({"response": _bienvenida, "isBot": true});
+    _cargar();
+  }
+
+  Future<void> _cargar() async {
+    try {
+      final faq = await (widget.cargarFaq ?? FaqOffline.cargar)();
+      if (!mounted) return;
+      setState(() {
+        _faq = faq;
+        _bot(_bienvenida);
+        _botones = _botonesTemas(todos: false);
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _errorCarga = true;
+        _bot('No pude abrir las respuestas sin conexión. Si es una emergencia, **llama al 911**.');
+      });
+    }
   }
 
   String get _bienvenida {
     final motivo = widget.sinInternet
         ? 'En este momento **no tienes conexión a internet**.'
         : 'En este momento **el asistente no está disponible**.';
-    return '👋 ¡Hola! Soy tu asistente virtual de salud.\n$motivo Sin embargo, puedo responderte las preguntas que están a continuación.\nPor favor, **presiona el botón con la pregunta que quieras conocer!**';
+    return '👋 ¡Hola! Soy tu asistente virtual de salud.\n$motivo Aun así, puedo responderte '
+        'con información validada por profesionales de salud.\n'
+        '**Escribe tu pregunta** o **elige un tema**.';
   }
 
-  void loadChatRules() async {
-    final jsonString =
-        await rootBundle.loadString('assets/offline_messages.json');
-    final Map<String, dynamic> data = json.decode(jsonString);
-    offlineMessages = Map<String, dynamic>.from(data);
+  void _bot(String texto) => _messages.add({"text": texto, "isBot": true});
+  void _usuaria(String texto) => _messages.add({"text": texto, "isBot": false});
+
+  List<_Boton> _botonesTemas({required bool todos}) {
+    final temas = _faq!.temas;
+    final mostrar = todos ? temas : temas.take(_temasIniciales);
+    return [
+      ...mostrar.map((t) => _Boton(t.titulo, _Accion.tema, tema: t)),
+      if (!todos && temas.length > _temasIniciales) const _Boton('Más temas', _Accion.temas),
+    ];
   }
 
-  void _sendMessage([Map<String, dynamic>? dataPayload]) async {
-    _quickReplies = null;
-    String message = dataPayload?['title'];
-
-    if (message == "¿Qué es el VPH?") {
-      dataPayload = offlineMessages[message];
-    } else if (message == "¿Qué es el Cáncer de Cuello Uterino?") {
-      dataPayload = offlineMessages[message];
-    } else if (message == "¿Qué es el Automuestreo?") {
-      dataPayload = offlineMessages[message];
-    } else if (message == "Violencia de Género") {
-      dataPayload = offlineMessages[message];
-    } else if (message == "Regresar") {
-      _messages.clear();
-      _messages.add({"response": _bienvenida, "isBot": true});
-      _quickReplies = [
-        {"title": "¿Qué es el VPH?", "payload": ""},
-        {"title": "¿Qué es el Cáncer de Cuello Uterino?", "payload": ""},
-        {"title": "¿Qué es el Automuestreo?", "payload": ""},
-        {"title": "Violencia de Género", "payload": ""}
+  List<_Boton> _botonesTrasRespuesta(String? detalle) => [
+        if (detalle != null) _Boton('Más información', _Accion.detalle, detalle: detalle),
+        const _Boton('Ver temas', _Accion.temas),
       ];
-      setState(() {});
-      return;
-    }
-    if (message.isNotEmpty) {
-      setState(() {
-        _messages.add({"response": message, "isBot": false});
-        _isLoading = true;
-        _messages.add({"response": '', "loading": true, "isBot": true});
-      });
 
-      FocusScope.of(context).unfocus(); // Ocultar el teclado
+  void _enviarTexto() {
+    final faq = _faq;
+    final mensaje = _controller.text.trim();
+    if (faq == null || mensaje.isEmpty) return;
+    _controller.clear();
+    FocusScope.of(context).unfocus();
 
-      _startLoadingAnimation();
+    setState(() {
+      _usuaria(mensaje);
 
-      await Future.delayed(Duration(seconds: 1));
-
-      setState(() {
-        _isLoading = false;
-        _loadingTimer?.cancel(); // Detener animación
-        _messages.removeWhere((msg) => msg["loading"] == true);
-
-        _messages.add({"response": dataPayload?['response'], "isBot": true});
-
-        if (dataPayload?['quick_replies'] != null) {
-          _quickReplies = List<Map<String, dynamic>>.from(
-              dataPayload?['quick_replies'] as List<dynamic>);
-        }
-      });
-    }
-  }
-
-  void _startLoadingAnimation() {
-    _loadingTimer?.cancel();
-    _loadingIndex = 0;
-    _loadingTimer = Timer.periodic(const Duration(milliseconds: 500), (timer) {
-      if (!_isLoading) {
-        timer.cancel();
+      final fija = faq.respuestaFija(mensaje);
+      if (fija != null) {
+        _bot(fija.respuesta);
+        _botones = _botonesTrasRespuesta(fija.detalle);
         return;
       }
-      setState(() {
-        _loadingIndex = (_loadingIndex + 1) % 4;
-      });
+
+      final sugerencias = faq.sugerencias(mensaje);
+      if (sugerencias.isEmpty) {
+        _bot('No encontré esa pregunta entre las respuestas disponibles sin conexión. '
+            'Prueba con otras palabras o elige un tema:');
+        _botones = _botonesTemas(todos: true);
+      } else {
+        _bot('Sin conexión solo puedo darte respuestas ya preparadas. '
+            '**¿Te refieres a alguna de estas preguntas?**');
+        _botones = [
+          ...sugerencias.map((r) => _Boton(r.titulo, _Accion.respuesta, respuesta: r)),
+          const _Boton('Ninguna, ver temas', _Accion.temas),
+        ];
+      }
     });
+  }
+
+  void _tocar(_Boton boton) {
+    switch (boton.accion) {
+      case _Accion.detalle:
+        _mostrarDialogo(context, boton.detalle!);
+      case _Accion.respuesta:
+        setState(() {
+          _usuaria(boton.titulo);
+          _bot(boton.respuesta!.respuesta);
+          _botones = _botonesTrasRespuesta(boton.respuesta!.detalle);
+        });
+      case _Accion.tema:
+        setState(() {
+          _usuaria(boton.titulo);
+          _bot('Estas son las preguntas que puedo responder sobre **${boton.tema!.titulo}**:');
+          _botones = [
+            ...boton.tema!.respuestas
+                .map((r) => _Boton(r.titulo, _Accion.respuesta, respuesta: r)),
+            const _Boton('Ver temas', _Accion.temas),
+          ];
+        });
+      case _Accion.temas:
+        setState(() {
+          _bot('Elige un tema:');
+          _botones = _botonesTemas(todos: true);
+        });
+    }
   }
 
   @override
   void dispose() {
-    focusNode.dispose();
+    _controller.dispose();
     super.dispose();
   }
 
@@ -155,25 +190,24 @@ class _ChatbotPageState extends State<OfflineChat> {
                   child: ListView.builder(
                 reverse: true,
                 padding: const EdgeInsets.all(10),
-                itemCount: _messages.length + (_quickReplies != null ? 1 : 0),
+                itemCount: _messages.length + (_botones != null ? 1 : 0),
                 itemBuilder: (context, index) {
-                  if (_quickReplies != null) {
+                  if (_botones != null) {
                     index = index - 1;
                   }
 
                   if (index < 0) {
-                    return _replyButtons(_quickReplies!);
+                    return _replyButtons(_botones!);
                   }
 
                   final message = _messages[_messages.length - 1 - index];
-                  final messageRequest = MessageRequest(
-                      text: message["response"],
+                  return _buildChatBubble(MessageRequest(
+                      text: message["text"],
                       sender: message["isBot"] ? Sender.bot : Sender.user,
-                      loading: message["loading"] ?? false);
-
-                  return _buildChatBubble(messageRequest);
+                      loading: false));
                 },
               )),
+              _buildMessageInput(),
             ],
           ),
         ),
@@ -187,15 +221,12 @@ class _ChatbotPageState extends State<OfflineChat> {
         elevation: 10,
         title: Row(
           children: [
-            Image.asset('assets/images/chatbot.png',
-                height: 30), // Ícono del chatbot
+            Image.asset('assets/images/chatbot.png', height: 30), // Ícono del chatbot
             const SizedBox(width: 10),
             Text(
-              "SISA CHAT",
+              "SISA CHAT · sin conexión",
               style: TextStyle(
-                  fontSize: 15,
-                  fontWeight: FontWeight.bold,
-                  color: AllowedColors.red),
+                  fontSize: 15, fontWeight: FontWeight.bold, color: AllowedColors.red),
             ),
           ],
         ),
@@ -203,24 +234,6 @@ class _ChatbotPageState extends State<OfflineChat> {
   }
 
   Widget _buildChatBubble(MessageRequest message) {
-    if (message.loading) {
-      return Align(
-        alignment: Alignment.centerLeft,
-        child: Container(
-          margin: const EdgeInsets.symmetric(vertical: 5, horizontal: 10),
-          padding: const EdgeInsets.all(12),
-          decoration: BoxDecoration(
-            color: AllowedColors.white,
-            borderRadius: BorderRadius.circular(12),
-          ),
-          child: Text(
-            '.' * _loadingIndex,
-            style: const TextStyle(fontSize: 12, color: AllowedColors.black),
-          ),
-        ),
-      );
-    }
-
     bool isBot = message.sender == Sender.bot;
     return Align(
       alignment: isBot ? Alignment.centerLeft : Alignment.centerRight,
@@ -232,45 +245,75 @@ class _ChatbotPageState extends State<OfflineChat> {
           borderRadius: BorderRadius.only(
             topLeft: const Radius.circular(12),
             topRight: const Radius.circular(12),
-            bottomLeft:
-                isBot ? const Radius.circular(0) : const Radius.circular(12),
-            bottomRight:
-                isBot ? const Radius.circular(12) : const Radius.circular(0),
+            bottomLeft: isBot ? const Radius.circular(0) : const Radius.circular(12),
+            bottomRight: isBot ? const Radius.circular(12) : const Radius.circular(0),
           ),
         ),
         child: MarkdownBody(
           data: message.text.replaceAll("\n", "  \n"),
           styleSheet: MarkdownStyleSheet(
-            p: TextStyle(
-                color: isBot ? AllowedColors.black : AllowedColors.white),
+            p: TextStyle(color: isBot ? AllowedColors.black : AllowedColors.white),
           ),
         ),
       ),
     );
   }
 
-  Widget _replyButtons(List<Map<String, dynamic>> answers) {
+  Widget _replyButtons(List<_Boton> botones) {
     return Wrap(
       spacing: 8,
       runSpacing: 8,
       alignment: WrapAlignment.center,
-      children: answers
-          .map((answer) => ElevatedButton(
+      children: botones
+          .map((boton) => ElevatedButton(
+                onPressed: () => _tocar(boton),
                 child: Text(
+                  boton.titulo,
                   textAlign: TextAlign.center,
-                  answer["title"]!,
                   style: const TextStyle(fontSize: 15),
                 ),
-                onPressed: () {
-                  if (answer["title"] == "Más información") {
-                    _mostrarDialogo(context, answer["response"]);
-                  } else {
-                    //_quickReplies = null;
-                    _sendMessage(answer);
-                  }
-                },
               ))
           .toList(),
+    );
+  }
+
+  Widget _buildMessageInput() {
+    final habilitado = _faq != null && !_errorCarga;
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+      child: Row(
+        children: [
+          Expanded(
+            child: TextField(
+              controller: _controller,
+              enabled: habilitado,
+              keyboardType: TextInputType.text,
+              textInputAction: TextInputAction.send,
+              onSubmitted: (_) => _enviarTexto(),
+              decoration: InputDecoration(
+                hintText: "Escribe tu pregunta...",
+                hintStyle: TextStyle(color: AllowedColors.gray, fontSize: 13),
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(30),
+                  borderSide: BorderSide.none,
+                ),
+                filled: true,
+                fillColor: AllowedColors.white,
+                contentPadding: const EdgeInsets.symmetric(horizontal: 15, vertical: 10),
+              ),
+            ),
+          ),
+          const SizedBox(width: 10),
+          CircleAvatar(
+            backgroundColor: habilitado ? AllowedColors.blue : AllowedColors.gray,
+            radius: 25,
+            child: IconButton(
+              icon: const Icon(Icons.send, color: AllowedColors.white),
+              onPressed: habilitado ? _enviarTexto : null,
+            ),
+          ),
+        ],
+      ),
     );
   }
 
@@ -284,15 +327,15 @@ class _ChatbotPageState extends State<OfflineChat> {
           child: Container(
             width: MediaQuery.of(context).size.width,
             height: MediaQuery.of(context).size.height * 0.9,
-            padding: EdgeInsets.all(16),
+            padding: const EdgeInsets.all(16),
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                const Text(
                   "Más información",
                   style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 Expanded(
                   child: SingleChildScrollView(
                     child: MarkdownBody(
@@ -303,17 +346,12 @@ class _ChatbotPageState extends State<OfflineChat> {
                     ),
                   ),
                 ),
-                SizedBox(height: 10),
+                const SizedBox(height: 10),
                 Align(
                   alignment: Alignment.bottomRight,
                   child: TextButton(
-                    onPressed: () {
-                      Navigator.of(context).pop(); // Cierra el diálogo
-                    },
-                    child: Text(
-                      "Cerrar",
-                      style: TextStyle(color: AllowedColors.blue),
-                    ),
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: Text("Cerrar", style: TextStyle(color: AllowedColors.blue)),
                   ),
                 ),
               ],

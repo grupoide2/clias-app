@@ -68,7 +68,7 @@ flutter:
     - assets/images/clias.jpg
     - assets/images/idrc.png
     - assets/images/logo_clias.png
-    - assets/offline_messages.json
+    - assets/faq_offline.json
     - assets/offline_form.json
     - assets/videos/automuestreo.mp4    
     - assets/videos/ccu.mp4    
