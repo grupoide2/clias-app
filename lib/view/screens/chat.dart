@@ -69,10 +69,9 @@ class _ChatbotPageState extends State<Chat> {
   Future<void> _checkInternet() async {
     setState(() => isChecking = true);
     isOnline = await ConnectivityService.hasInternetConnection();
-    setState(() => isChecking = false);
-    if (mounted && !isOnline) {
-      showSnackBar(context, "Sin conexión a internet");
-    }
+    // Sin aviso aquí: ConnectivityListener ya muestra "Sin conexión a internet" y abre el
+    // chat sin conexión. Este valor solo habilita o deshabilita la caja de texto.
+    if (mounted) setState(() => isChecking = false);
   }
 
   void _sendMessage() async {
