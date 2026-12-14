@@ -8,7 +8,7 @@ import 'package:flutter_markdown/flutter_markdown.dart';
 ///
 /// La usuaria puede escribir o navegar por temas. Sin conexión no hay embeddings y la búsqueda
 /// por palabras no es lo bastante precisa para responder directo, así que se ofrecen las mejores
-/// preguntas como botones y ella elige. Crisis y violencia se revisan antes que nada.
+/// preguntas como botones y ella elige. 
 class OfflineChat extends StatefulWidget {
   /// true: la usuaria no tiene internet. false: hay internet, pero el asistente no responde.
   final bool sinInternet;
@@ -22,7 +22,7 @@ class OfflineChat extends StatefulWidget {
   State<OfflineChat> createState() => _OfflineChatState();
 }
 
-enum _Accion { respuesta, tema, temas, detalle }
+enum _Accion { respuesta, tema, verMas, temas, detalle }
 
 class _Boton {
   final String titulo;
@@ -31,11 +31,18 @@ class _Boton {
   final TemaOffline? tema;
   final String? detalle;
 
-  const _Boton(this.titulo, this.accion, {this.respuesta, this.tema, this.detalle});
+  /// Para "Ver más": desde qué pregunta del tema seguir.
+  final int desde;
+
+  const _Boton(this.titulo, this.accion,
+      {this.respuesta, this.tema, this.detalle, this.desde = 0});
 }
 
 class _OfflineChatState extends State<OfflineChat> {
   static const int _temasIniciales = 4;
+
+  /// Preguntas de un tema por página: con más, los botones tapan el mensaje del bot.
+  static const int _preguntasPorPagina = 8;
 
   final TextEditingController _controller = TextEditingController();
   final List<Map<String, dynamic>> _messages = [];
@@ -85,6 +92,20 @@ class _OfflineChatState extends State<OfflineChat> {
     return [
       ...mostrar.map((t) => _Boton(t.titulo, _Accion.tema, tema: t)),
       if (!todos && temas.length > _temasIniciales) const _Boton('Más temas', _Accion.temas),
+    ];
+  }
+
+  /// Hasta [_preguntasPorPagina] preguntas del tema desde [desde], "Ver más" si quedan y "Ver temas".
+  List<_Boton> _paginaDeTema(TemaOffline tema, int desde) {
+    final hasta = desde + _preguntasPorPagina;
+    return [
+      ...tema.respuestas
+          .skip(desde)
+          .take(_preguntasPorPagina)
+          .map((r) => _Boton(r.titulo, _Accion.respuesta, respuesta: r)),
+      if (tema.respuestas.length > hasta)
+        _Boton('Ver más', _Accion.verMas, tema: tema, desde: hasta),
+      const _Boton('Ver temas', _Accion.temas),
     ];
   }
 
@@ -140,11 +161,12 @@ class _OfflineChatState extends State<OfflineChat> {
         setState(() {
           _usuaria(boton.titulo);
           _bot('Estas son las preguntas que puedo responder sobre **${boton.tema!.titulo}**:');
-          _botones = [
-            ...boton.tema!.respuestas
-                .map((r) => _Boton(r.titulo, _Accion.respuesta, respuesta: r)),
-            const _Boton('Ver temas', _Accion.temas),
-          ];
+          _botones = _paginaDeTema(boton.tema!, 0);
+        });
+      case _Accion.verMas:
+        setState(() {
+          _bot('Más preguntas sobre **${boton.tema!.titulo}**:');
+          _botones = _paginaDeTema(boton.tema!, boton.desde);
         });
       case _Accion.temas:
         setState(() {

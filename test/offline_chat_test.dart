@@ -74,9 +74,27 @@ void main() {
 
     await tester.tap(find.text('Violencia de género'));
     await tester.pumpAndSettle();
-    // Con 20 botones la burbuja queda fuera de lo visible; se revisan los botones del tema.
-    final violencia = faq.temas.firstWhere((t) => t.id == 'violencia');
-    expect(find.text(violencia.respuestas.first.titulo), findsOneWidget);
+    expect(hayTexto('Estas son las preguntas que puedo responder sobre'), isTrue);
+    final violencia = faq.temas.firstWhere((t) => t.id == 'violencia').respuestas;
+    expect(violencia.length, greaterThan(16)); // la prueba necesita al menos 3 páginas
+
+    // Página 1: las primeras 8, "Ver más" y "Ver temas".
+    expect(find.text(violencia[0].titulo), findsOneWidget);
+    expect(find.text(violencia[7].titulo), findsOneWidget);
+    expect(find.text(violencia[8].titulo), findsNothing);
+    expect(find.text('Ver más'), findsOneWidget);
+
+    // Página 2: de la 9 a la 16.
+    await tester.tap(find.text('Ver más'));
+    await tester.pumpAndSettle();
+    expect(find.text(violencia[8].titulo), findsOneWidget);
+    expect(find.text(violencia[0].titulo), findsNothing);
+
+    // Última página: sin "Ver más".
+    await tester.tap(find.text('Ver más'));
+    await tester.pumpAndSettle();
+    expect(find.text(violencia.last.titulo), findsOneWidget);
+    expect(find.text('Ver más'), findsNothing);
     expect(find.text('Ver temas'), findsOneWidget);
   });
 }
