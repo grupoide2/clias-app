@@ -27,26 +27,44 @@ class _ConnectivityListenerState extends State<ConnectivityListener> {
     _startMonitoring();
   }
 
+  bool _verificando = false;
+
   void _startMonitoring() {
-    _timer = Timer.periodic(const Duration(seconds: 3), (_) async {
-      final isOnline = await ConnectivityService.hasInternetConnection();
-      if (!isOnline && !_wasOffline) {
-        _wasOffline = true;
-        if (mounted) {
-          showSnackBar(context, "Sin conexión a internet",
-              type: SnackBarType.warning);
-          Navigator.of(context).push(
-            MaterialPageRoute(builder: (_) => const OfflineChat()),
-          );
-        }
-      } else if (isOnline && _wasOffline) {
-        _wasOffline = false;
-        if (!mounted) return;
-        showSnackBar(context, "Recuperaste la conexión a internet",
-            type: SnackBarType.success);
-        _checkAuth(context);
+    // Primera revisión al abrir: sin internet se pasa de inmediato al chat sin conexión,
+    // en lugar de esperar al primer tic de 3 s.
+    _verificar();
+    _timer = Timer.periodic(const Duration(seconds: 3), (_) => _verificar());
+  }
+
+  /// Una revisión a la vez: la consulta puede tardar hasta 3 s y se solaparía con el siguiente tic.
+  Future<void> _verificar() async {
+    if (_verificando) return;
+    _verificando = true;
+    try {
+      await _revisarConexion();
+    } finally {
+      _verificando = false;
+    }
+  }
+
+  Future<void> _revisarConexion() async {
+    final isOnline = await ConnectivityService.hasInternetConnection();
+    if (!isOnline && !_wasOffline) {
+      _wasOffline = true;
+      if (mounted) {
+        showSnackBar(context, "Sin conexión a internet",
+            type: SnackBarType.warning);
+        Navigator.of(context).push(
+          MaterialPageRoute(builder: (_) => const OfflineChat()),
+        );
       }
-    });
+    } else if (isOnline && _wasOffline) {
+      _wasOffline = false;
+      if (!mounted) return;
+      showSnackBar(context, "Recuperaste la conexión a internet",
+          type: SnackBarType.success);
+      _checkAuth(context);
+    }
   }
 
   void _checkAuth(BuildContext context) async {

@@ -4,27 +4,12 @@ import 'package:chatbot/model/requests/message_request.dart';
 import 'package:chatbot/service/connectivity_service.dart';
 import 'package:chatbot/service/sesion_chat_service.dart';
 import 'package:chatbot/service/chat_service.dart';
+import 'package:chatbot/view/screens/offline_chat.dart';
 import 'package:chatbot/view/widgets/pdf_viewer.dart';
 import 'package:chatbot/view/widgets/utils.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_markdown/flutter_markdown.dart';
 import 'package:chatbot/model/storage/storage.dart';
-import 'package:logging/logging.dart';
-
-Logger _log = Logger('Chat');
-
-String? userId;
-
-Future<String> getUserId() async {
-  userId = await secureStorage.read(key: "user_id");
-  if (userId != null) {
-    _log.fine("Clean user ID: $userId");
-  } else {
-    _log.severe("User ID not found in secure storage.");
-  }
-
-  return userId!;
-}
 
 class Chat extends StatefulWidget {
   const Chat({super.key});
@@ -34,6 +19,8 @@ class Chat extends StatefulWidget {
 }
 
 class _ChatbotPageState extends State<Chat> {
+  static const String _verSinConexion = "Ver respuestas sin conexión";
+
   bool isChecking = true;
   bool isOnline = false;
   final focusNode = FocusNode();
@@ -43,6 +30,7 @@ class _ChatbotPageState extends State<Chat> {
   final List<Map<String, dynamic>> _messages = [];
   final initTimestamp = DateTime.now();
   String? _chatSessionId;
+  Future<void>? _inicioSesion;
   int _mensajesPaciente = 0;
   bool _sesionFinalizada = false;
 
@@ -55,25 +43,7 @@ class _ChatbotPageState extends State<Chat> {
   void initState() {
     super.initState();
     _checkInternet();
-    _registrarInicioChatbot();
-    chatService.connect();
-    chatService.socket.on('bot_uttered', (data) {
-      if (mounted) {
-        setState(() {
-          _isLoading = false;
-          _loadingTimer?.cancel(); // Detener animación
-          _messages.removeWhere((msg) => msg["loading"] == true);
-          if (data.containsKey('text')) {
-            _messages.add({"text": "${data['text']}", "isBot": true});
-          }
-
-          if (data['quick_replies'] != null) {
-            _quickReplies = List<Map<String, dynamic>>.from(
-                data['quick_replies'] as List<dynamic>);
-          }
-        });
-      }
-    });
+    _inicioSesion = _registrarInicioChatbot();
   }
 
   Future<void> _registrarInicioChatbot() async {
@@ -85,33 +55,73 @@ class _ChatbotPageState extends State<Chat> {
     );
   }
 
+  /// Id de la sesión de chatbot (lo usa el backend como session_id anónimo).
+  /// Si /inicio falló al abrir el chat, se reintenta una vez.
+  Future<String?> _obtenerSessionId() async {
+    await _inicioSesion;
+    if (_chatSessionId == null) {
+      _inicioSesion = _registrarInicioChatbot();
+      await _inicioSesion;
+    }
+    return _chatSessionId;
+  }
+
   Future<void> _checkInternet() async {
     setState(() => isChecking = true);
     isOnline = await ConnectivityService.hasInternetConnection();
-    setState(() => isChecking = false);
-    if (mounted && !isOnline) {
-      showSnackBar(context, "Sin conexión a internet");
-    }
+    // Sin aviso aquí: ConnectivityListener ya muestra "Sin conexión a internet" y abre el
+    // chat sin conexión. Este valor solo habilita o deshabilita la caja de texto.
+    if (mounted) setState(() => isChecking = false);
   }
 
   void _sendMessage() async {
-    _quickReplies = null;
-    String message = _messageController.value.text.trim();
-    if (message.isNotEmpty) {
-      _mensajesPaciente++;
-      setState(() {
-        _messages.add({"text": message, "isBot": false});
-        _isLoading = true;
-        _messages.add({"text": '', "loading": true, "isBot": true});
-      });
+    if (_isLoading) return; // una pregunta a la vez
+    final String message = _messageController.value.text.trim();
+    if (message.isEmpty) return;
 
-      FocusScope.of(context).unfocus();
+    _mensajesPaciente++;
+    setState(() {
+      _quickReplies = null;
+      _messages.add({"text": message, "isBot": false});
+      _isLoading = true;
+      _messages.add({"text": '', "loading": true, "isBot": true});
+    });
+    _messageController.clear();
+    FocusScope.of(context).unfocus();
+    _startLoadingAnimation();
 
-      _startLoadingAnimation();
-
-      chatService.sendMessage(message, await getUserId());
-      _messageController.clear();
+    Map<String, dynamic> respuestaBot;
+    List<Map<String, dynamic>>? botones;
+    try {
+      final sessionId = await _obtenerSessionId();
+      if (sessionId == null) {
+        throw const ChatbotException(ChatService.mensajeNoDisponible,
+            servicioCaido: true);
+      }
+      final respuesta = await chatService.enviarMensaje(
+        sessionId: sessionId,
+        mensaje: message,
+      );
+      respuestaBot = {"text": respuesta.textoParaMostrar(), "isBot": true};
+      botones = respuesta.quickReplies();
+    } on ChatbotException catch (e) {
+      respuestaBot = {"text": e.mensaje, "isBot": true};
+      // Si el asistente no responde, se ofrecen las FAQ validadas sin conexión (faq_offline.json).
+      if (e.servicioCaido) {
+        botones = [
+          {"title": _verSinConexion, "payload": ""}
+        ];
+      }
     }
+
+    if (!mounted) return;
+    setState(() {
+      _isLoading = false;
+      _loadingTimer?.cancel(); // Detener animación
+      _messages.removeWhere((msg) => msg["loading"] == true);
+      _messages.add(respuestaBot);
+      _quickReplies = botones;
+    });
   }
 
   /// Cierra la sesión de chatbot una sola vez (por "¿Salir del chat?" o al destruirse la pantalla).
@@ -143,7 +153,8 @@ class _ChatbotPageState extends State<Chat> {
   void dispose() {
     // Red de seguridad: si la pantalla se destruye sin pasar por "¿Salir del chat?".
     _finalizarSesion();
-    chatService.disconnect();
+    _loadingTimer?.cancel();
+    chatService.cerrar();
     focusNode.dispose();
     super.dispose();
   }
@@ -299,6 +310,10 @@ class _ChatbotPageState extends State<Chat> {
                     _mostrarDialogo(context, answer["payload"]);
                   } else if (answer["title"] == "Ver imagen") {
                     showPdfDialog(context, answer["payload"]);
+                  } else if (answer["title"] == _verSinConexion) {
+                    Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => const OfflineChat(sinInternet: false),
+                    ));
                   }
                 },
               ))
@@ -392,12 +407,13 @@ class _ChatbotPageState extends State<Chat> {
                 ),
                 const SizedBox(width: 10),
                 CircleAvatar(
-                  backgroundColor:
-                      isOnline ? AllowedColors.blue : AllowedColors.gray,
+                  backgroundColor: isOnline && !_isLoading
+                      ? AllowedColors.blue
+                      : AllowedColors.gray,
                   radius: 25,
                   child: IconButton(
                     icon: const Icon(Icons.send, color: AllowedColors.white),
-                    onPressed: isOnline ? _sendMessage : null,
+                    onPressed: isOnline && !_isLoading ? _sendMessage : null,
                   ),
                 ),
               ],
